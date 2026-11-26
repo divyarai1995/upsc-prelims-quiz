@@ -2,6 +2,222 @@
  "month": "2026-11",
  "briefs": [
   {
+   "id": "57a5699ebe",
+   "date": "2026-11-26",
+   "title": "SSC plans to use indigenous examination devices to take computer-based tests beyond private centres",
+   "summary": "The Staff Selection Commission has floated an RFP for indigenous examination tablets, attracting interest from over 25 bidders, says its chairman. It is also exploring edge-based CCTV systems, as defence officials seek homegrown space, AI and communication…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/ssc-plans-to-use-indigenous-examination-devices-to-take-computer-based-tests-beyond-private-centres/article71745706.ece",
+   "category": "Science & Tech"
+  },
+  {
+   "id": "cda9275f0c",
+   "date": "2026-11-26",
+   "title": "India’s satellite supply chain ‘highly dependent on imports’, says space body",
+   "summary": "India’s space economy is currently valued at nearly $9 billion and is set to grow to $40-45 billion in less than a decade",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/indias-satellite-supply-chain-highly-dependent-on-imports-says-space-body/article71743312.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "b54c7d5c77",
+   "date": "2026-11-26",
+   "title": "New images reveal crater on asteroid hit by NASA’s DART planetary defence mission",
+   "summary": "The DART, short for Double Asteroid Redirection ⁠Test, spacecraft collided with Dimorphos on September 26, 2022; asteroid tumbles in space, with boulders flying around",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/new-images-reveal-crater-on-asteroid-struck-by-dart-spacecraft/article71745339.ece",
+   "category": "Science & Tech"
+  },
+  {
+   "id": "583726b2c9",
+   "date": "2026-11-26",
+   "title": "India, China hold high-level talks in Arunachal sector on border management, LAC issues: MEA",
+   "summary": "MEA spokesperson Randhir also addressed a report claiming China-sourced satellite data may have aided Pakistan in tracking Indian troop movements and monitoring installations during Operation Sindoor",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/india-china-hold-high-level-talks-in-arunachal-sector-on-border-management-lac-issues-mea/article71745024.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "fe29ef4951",
+   "date": "2026-11-26",
+   "title": "Jharkhand CM moves resolution against amended Mines and Minerals Act, claims ₹13,000 crore annual revenue loss",
+   "summary": "Moving the resolution, Hemant Soren said the amendment, passed by Parliament in August, would adversely affect the State's financial position and its ability to fund welfare and development programmes",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-resolution-against-amended-mines-minerals-law-hemant-soren-govt/article71745477.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "d0a51f0bf7",
+   "date": "2026-11-26",
+   "title": "Cyril Ramaphosa wins court bid to overturn impeachment report",
+   "summary": "The 74-year-old leader was accused of hiding from police and tax authorities a 2020 break-in and theft of $580,000, which was stashed in furniture at his luxury Phala Phala farmhouse in the northern Limpopo province",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/cyril-ramaphosa-wins-court-bid-to-overturn-impeachment-report/article71745568.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "989e0001b2",
+   "date": "2026-11-26",
+   "title": "Top 10 math problems AI models have taken a run at in 2026 (so far)",
+   "summary": "A flurry of announcements landed in the third week of November claiming that various artificial intelligence (AI) models had solved longstanding mathematical problems",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/top-10-math-problems-ai-models-have-taken-a-run-at-in-2026-so-far/article71745209.ece",
+   "category": "Science & Tech"
+  },
+  {
+   "id": "b727418a04",
+   "date": "2026-11-26",
+   "title": "Supreme Court upholds IDBI Bank Ltd. is not a 'State' under Article 12 of the Constitution of India",
+   "summary": "Supreme Court upholds IDBI Bank Ltd. is not a 'State' under Article 12 of the Constitution of India BW Legal World",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWmd3QmZib3lhUm40TkxhTmRxOS0wXzIweDgyS0JXZWlXc1hQeVVTRWtIYm5QTjNxNV9QNFYzaU1lZXpqeWM1WlYtbjVkTTcxTFB3WTBBRUJUM0JOOHJfbUVBNDAwb05EQlByTWM1aTcwYWNLM0pRUjg5ZzVkVkJ5eHFtX19oVUxJNnpuTmdaaFhNNDd6UWowR3BFcmNIbVpnLXdwa2xtSzdrenpTeTdVUzViQjFFS3pSdWtITzEtUWwySmxJYmRiZ2hxeWNVUmVreENXWVhDUQ?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "d38aaf925f",
+   "date": "2026-11-26",
+   "title": "Food inflation pressures persist in November ahead of RBI monetary policy meeting, Bulletin shows",
+   "summary": "Food inflation pressures persist in November ahead of RBI monetary policy meeting, Bulletin shows bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOekVFVHJqRlAzXzlxUU1sVTMxMl80VnFMdTNxYXFoeExhX050WUVCbEdDQUVOVXhDT0FrRjQyd25lcXhZaGRiWnhRc3FWNlVFWHdSZDlpRmFaeUhLQzF1a2NSSjNQYV9ucXNiUVpodHViUGpyazZYTWlmWGM3ZmtSLVp2VUx5Y2xId2tUNktCY19rdkxURHpncGo2Q29idjV2Qk9oZl9xUjVYYzJtX21Lc0FUbUE2RDRzb1E5SzBMYzNwcHF5U0JiWGNzRWtJNmhlMWFKOHlBVkdZT2FIWGJrVXFuUml0RG9WZ1NTUTFB0gHzAUFVX3lxTE1oS2s2WFZubjM4NGdCYUJLWHFaVDk3NzJNQUE0U2ZYZ0pidWRsUHJBUHhQMkdFNGFqSlhzdllnWHNEVTFYSURiSmFDVnNVWWFLanFUNHBBelRubmlUTGZ3b2FpVmdFSEdrRG5pdktiWk9CX1NPRUFDQVZ6cnlzdTNQRU95TVlrY0YzV2dLQzJDOWtVcW9qVGRSWm5oRk15alVNVGhPTWxFamJ5M21ULW1sSHRxYXVHUkQzbS1RZFlObWNSWGduaGxVeURjQzZOZ195T0VuU0QwMXFfWWRkbW5ldUVEU0o4VFV3NnV2RTJSajFXWQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "3654f1886c",
+   "date": "2026-11-26",
+   "title": "FPI outflows of USD 9.6 billion outweigh FDI inflows in Q1 FY27: RBI",
+   "summary": "FPI outflows of USD 9.6 billion outweigh FDI inflows in Q1 FY27: RBI bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzE4MVNqTnBUaXdkc3BRa09ZMGl4Yk9RNXl5a2lPQ0stMGZ6elk4NEVNbHpjc3B1bm9YeS0zMTZNOHVEZUd2cmxoa3ZvSFBvYlE1cE5mWVJXMDU1UllfM1pVLW5yRzFsVXB3SmFLT2Z2RnE0NGppWDQ1cnZFalJDLVdwQ1Y1cmlJcWUtQW9YcEExZzF0TEdIRF9WZERJTDFCa3NaX291eUNBNThTNG1GUWxhQXVoUlY2R1JGdWZic2s2cnlmOVRJ0gHMAUFVX3lxTFBsY1lFcVdaM3JEaHhiU0EyNGpQUjB5MzVPTElFcVRLX3ZVTkFzel8tVlBjMnVHUjBHT0txYTlDMExNOTlMcmpmUE9QWXc2UHBXTFpNcXNvYVBRRlFGb1N3SV9iZmtiQ0RMeS1BUFIxZU1IU0N2d3VaT3VzT3FVam0xcVdzS0pBWnBHcjlrbXRaRFJsZnRLZ1QzWFo3MEtVcGVmdlBtb3hRWGljZGp3cVpIX2xCVzFjb2hCbGUtYXc4N0REdUdUcmk2UTFaSQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "4d44154804",
+   "date": "2026-11-26",
+   "title": "Anand Mohan Premature Release Quashed By Supreme Court, Bihar 2023 Remission Amendment Struck Down",
+   "summary": "Anand Mohan Premature Release Quashed By Supreme Court, Bihar 2023 Remission Amendment Struck Down LawChakra",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yZ1hqZTcwRVpOSFN0dzRwaU1fSUhvbnBHQUU5MDRCNUstdGxMWmFWQkFJTEVNbDJ4RTlNMTlhdElOU0luc09uWExPaXh3bmc4OFphNlR6SGczVE4tdFYxQXpQdi12RWdCR3RwVlUzYXpoSEU?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "225ac1776e",
+   "date": "2026-11-26",
+   "title": "Rebel AAP MLA’s poser on ‘education revolution’ in Punjab: a reality check",
+   "summary": "AAP has since made school education a central part of its political identity. Its initiatives include the Schools of Eminence scheme, teacher training, foundational-learning programmes, and larger parent-teacher meetings.",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/education/rebel-aap-mlas-poser-on-education-revolution-in-punjab-a-reality-check/article71550187.ece",
+   "category": "Schemes & Initiatives"
+  },
+  {
+   "id": "b5166a26dc",
+   "date": "2026-11-26",
+   "title": "Second attempt to tranquilise wild tusker Chakkakompan underway in Chinnakkanal: Keralam Forest Minister",
+   "summary": "Shibu Baby John says the mission, which began on Wednesday, had to be called off in the evening due to adverse weather conditions. The elephant was located again on Thursday morning in a cardamom plantation, and Forest dept team is monitoring its movements…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/kerala/second-attempt-to-tranquilise-wild-tusker-chakkakompan-underway-in-chinnakkanal-keralam-forest-minister/article71745331.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "4726c6d2a5",
+   "date": "2026-11-26",
+   "title": "U.S. Army declares success in detonation of lead-based explosives stockpile in Iowa",
+   "summary": "The Army and the U.S. Environmental Protection Agency said emission monitors detected zero levels of airborne lead in the surrounding region immediately after the explosion",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/us-army-declares-success-in-detonation-of-lead-based-explosives-stockpile-in-iowa/article71745045.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "c6a3969254",
+   "date": "2026-11-26",
+   "title": "India May Launch Second Round Of Rare Earth Magnet Manufacturing Scheme: Report",
+   "summary": "India May Launch Second Round Of Rare Earth Magnet Manufacturing Scheme: Report ACKO Drive",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjRkVElvUnJ1N3dBX3RaUDF6Zy1FeUREc2VhNHVkdDByTmJYcy1sMjMzVldnWDBnRUI1NkR4VHRjdVVtRDNJOHpZUzFXLUw5SG9uZ21iNURKdVdGd1BVMUZpSUJTUGlsOXJ5NFExOU11cTd5THVta1dObUZRbWFUc0Q0Q08wUWN5M1JIZmx2alpXbHdXb1UyOGEzakUtbXVuXzE2ZmhnNk9VQQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "0abc9ab3f7",
+   "date": "2026-11-26",
+   "title": "Inflation more generalised, more categories seeing price hikes: RBI paper",
+   "summary": "Inflation more generalised, more categories seeing price hikes: RBI paper Business Standard",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSDl0N2FTcXIwaFRaUFpHWEpaMlBTQVBzeF96YlBheDVJZFBzbEZMb1B3TU9Bc1hILVB2TG5oVlhUcGZaYldqRERPeGw4WFU3dVc0X3pNU0l0RHBnZm1aUWNrNUxrXzNXeFVGS3RsU3RhX3J0eHRZZENOYXQxd1dQSXNxVXhRUk5pc0NRcUs4WHZNenlpWXBXYzJDbTZhMEZ2REE2V1dEcjNsV05MWWNPM0dvUjIxUDhIQlNNUWcxSGthbzNmZUtMZW9mZjktbk5ncTM3cNIB2gFBVV95cUxOWVFPYTFrVnFSeXd4bmZkU3ZmQ1lHM2lZc3M5cGxtekdsdGZpNjdVUy05cFYxenFVX2hSNnVzSUZURkotbWZwQ0tpZ1hVZnE0dEF6SzNTREhVb1BhWXZiRXF3R0pCQU5yT2Q1QlRFcTJEYnhOYXZtVHQtT1AtMFRkRGo3bzFnYWJSWEtIbV9OSDdzcDZ6bVlDQnJqREFXYlR1dzZJYUx5Sy0zNU1LMHZPLS1Bcl9ydG9USHZ5aTZDaTV0ajByaU9iUENUd0h2aDVBZzVPVER3LTNndw?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "83535bfe86",
+   "date": "2026-11-26",
+   "title": "Breaking: AIIMS New Delhi gets Health Ministry's approval for DM Procedural Dermatology programme",
+   "summary": "Breaking: AIIMS New Delhi gets Health Ministry's approval for DM Procedural Dermatology programme Medical Dialogues",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUG4yQnltTVp0aGl3dnhJODdHRl9QbF9tNEJ2em9FTkJyNG5tZ1E3LXNFV2NMeTBMTDNaa0VEcWI2dU5UV1BwQk1aNlM1bm9yR3FIbEc1QVpYS1NCcC1NMzRLWEduN0xYVmdCRFp1eUhFSnRvNVlXTlM3Ujk0YVRaZTdsWGRGLUlabzNKX2dhSUY2ZDIzUTdEY253T2V6Y0FlYkZ2N0Q3RkJ3YjR6c1FCQzE2Wl82NFdZYnJPOThOUmxWV2IxYUNQcGh4YTRtTUpFWFZLUTVQd2toSjMtWGfSAeMBQVVfeXFMTVpuV0IwdjRlenA2SGZFcUNOYkt4dDJLNDBDaS1vRU41N2ZJdDVYUlVPczdGUUZDT0pMU3A2ZDY2VVFXUWdaNDItRENNM2FCczVvWXNFNVRlTloxNTFWajY1bnpTUGdOdTRIQml6UnEzYlBzTmZvQ0xMLS1zM1NNSlNsRTJ5Y0o2LXVEeFRQdFM2OGd1Z0xPZVg3aHdLS0lLdE01anFpNTYycDhGS21mQll4RjYyUUgxRGd1MThLcW1hMFNtOHVRNWd3NW1WZV9oV3NwZmVndTlTVDYzaGRhWE1rS3c?oc=5",
+   "category": "Health"
+  },
+  {
+   "id": "345cd1d22e",
+   "date": "2026-11-26",
+   "title": "SECI Signs MoU with NIOS for Solarisation of Buildings Under PM Surya Ghar Scheme",
+   "summary": "SECI Signs MoU with NIOS for Solarisation of Buildings Under PM Surya Ghar Scheme Energetica India Magazine",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHpyaWRVbXR2UlJHY2pfSVRydkRZdU1uNXFoUUlHOHVhcFA0WG1fc0toRTJfbG50SXl3SVlmT2VaVTBFUGJyWWZKQ0E5V3FSSDQ3OE1zY1JHaTV3Vi1fODdzQWJPRFJFck1UOXdxZERLQnRuYWVMVm90ckswZkNCa2hldTNZRHpxWGJiXzN3cWFnWW1sbDFOMm1XY1QzRXQwb3pBRDVwMU9SaDBJcWhoV1BMeDlsZw?oc=5",
+   "category": "Environment"
+  },
+  {
+   "id": "c9f1d18b19",
+   "date": "2026-11-26",
+   "title": "India attracted close to $31 billion in climate and sustainability (C&S) equity funding between 2021 and 2026; large opportunities and white spaces for investment lie ahead over the next two decades: BCG IVCA Study",
+   "summary": "India attracted close to $31 billion in climate and sustainability (C&S) equity funding between 2021 and 2026; large opportunities and white spaces for investment lie ahead over the next two decades: BCG IVCA Study Newspatrolling.com",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVGcxdkpSMU5RazlzeEZUajdTRzFWcll6bkdZc1RQajFQa1RYQlFnTms4cHNMbHF0ZzhadlJBRm5ibkRwdWgwNHhJdGdLSEFyNTRwVjBWck4tQmE0bC1KRFlRaVBScmludHFWRUE1SzFqLXlRZ2d5M3FqZnlkUUNnSVgwNDFZb1NUOXU3V1NyNFhtZXVXeVZrVi1NRTNRT0Y0MHZZNVpBaWxtU3ZZM0U0eUdwdlVLN2RFUkk5QjhBcDJGcDVuZjBmLW81QUxLVVV6WEFOa2I4OUpsR1B5LVV2SHdNTmJnZHE5Tm5nNHV1YnBYRWtjMlJORDZYSlgzWTVyQ2dPWFpIWGRZandibnlnQg?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "59a112c342",
+   "date": "2026-11-26",
+   "title": "No Muslim, irrespective of political affiliation, can be prevented from offering Namaz in mosques: Madras High Court",
+   "summary": "Justice V. Lakshminarayanan says, as per Islam, it is only for Allah, the almighty, and not for ordinary mortals, to decide who is a Muslim and who is not. The orders were passed while disposing of a writ petition (criminal) filed by a BJP Minority Morcha o…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/no-muslim-irrespective-of-political-affiliation-can-be-prevented-from-offering-namaz-in-mosques-madras-high-court/article71745405.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "3386ae8ea8",
+   "date": "2026-11-26",
+   "title": "Keralam UDF govt forms sub-committee to finalise liquor policy",
+   "summary": "Sub-committee appears poised to walk a tightrope between the State’s fiscal exigencies and social, religious, and political sensitivities, including public health and family welfare concerns, centred on liquor consumption",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-udf-govt-forms-sub-committee-to-finalise-liquor-policy/article71745707.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "99bcf742b4",
+   "date": "2026-11-26",
+   "title": "Constitution Day: CJI Surya Kant says lawyers must not masquerade political agendas as professional duty",
+   "summary": "Courts must not be targetted for personal gain, CJI Surya Kant says",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/constitution-day-cji-surya-kant-says-lawyers-must-not-masquerade-political-agendas-as-professional-duty/article71745492.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "653b582a5a",
+   "date": "2026-11-26",
+   "title": "Amid wildlife deaths, Keralam Forest dept warns Sabarimala pilgrims against littering on Pamba route",
+   "summary": "Two bonnet macaques and a Nilgiri langur died after being hit by vehicles on the route between November 16 and 23, officials said",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/kerala/amid-wildlife-deaths-keralam-forest-dept-warns-sabarimala-pilgrims-against-littering-on-pamba-route/article71745553.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "5ea5b4cf26",
+   "date": "2026-11-26",
+   "title": "Addanda Cariappa protests over denial of permission for staging play",
+   "summary": "The controversial play ‘Gandhi Hatyeya Satya’ was denied permission owing to Mysuru City Police’s inability to provide adequate security for the performance, as elaborate arrangements had to be made for the Constitution Day celebrations scheduled on Novembe…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/karnataka/addanda-cariappa-protests-over-denial-of-permission-for-staging-play/article71745399.ece",
+   "category": "Polity & Governance"
+  },
+  {
    "id": "9716c1dac8",
    "date": "2026-11-25",
    "title": "COP31 failed to deliver. How climate negotiations can move forward from here",
@@ -171,6 +387,60 @@
    "source": "The Hindu · National",
    "url": "https://www.thehindu.com/news/national/tamil-nadu/thriupparankundram-deepathoon-tamil-nadu-john-doe-order-explained/article71741283.ece",
    "category": "Polity & Governance"
+  },
+  {
+   "id": "5f6c13a782",
+   "date": "2026-11-25",
+   "title": "Wildlife, forests, and culture in Gudalur: Sculptures, stories, and interactive workshops",
+   "summary": "Into the Forest, an ongoing exhibition in Gudalur explores the relationship between forests, wildlife and people through sculptures, stories, workshops for children and creative artefacts made using invasive plant species",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wildlife-forests-and-culture-in-gudalur-sculptures-stories-and-interactive-workshops/article71719217.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "632f8ead8d",
+   "date": "2026-11-25",
+   "title": "Great Nicobar Island project: Final Calcutta High Court hearing deferred as Centre seeks to file affidavit, objections",
+   "summary": "Centre argues that the FRA is not implemented in the A&NI, objects to some petitions claiming that they should be heard by the NGT or SC; next hearing posted for January 13, 2027; court to hear Attorney General of India on January 22",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/great-nicobar-island-project-final-calcutta-high-court-hearing-deferred-as-centre-seeks-to-file-affidavit-objections/article71743226.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "fe4685f8d0",
+   "date": "2026-11-25",
+   "title": "A rare bird on stony rivers shows why Himalayan water needs its sediment",
+   "summary": "The Himalayan rivers are home to several species that depend on rivers and their ecosystems, including fish, aquatic invertebrates like stonefly larvae and mayfly nymphs, and flora such as Himalayan alder and sea buckthorn along the banks and on the floodpl…",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ibisbill-rare-bird-stony-rivers-himalayan-water-sediment-illegal-mining/article71742273.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "801245c721",
+   "date": "2026-11-25",
+   "title": "Hostile architecture: the design choices keeping wildlife out of urban India",
+   "summary": "For animals and birds in India’s urban areas, hostile architecture takes many forms. ‘From spikes on ledges and nets over balconies to broken glass or spikes on compound walls that prevent animals from entering or perching,’ Shilpa Shirish, who specialises…",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/hostile-architecture-the-design-choices-keeping-wildlife-out-of-urban-india/article71742099.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "4cfaf1a033",
+   "date": "2026-11-25",
+   "title": "COP31 and the unmet promises of climate action",
+   "summary": "COP31 has once again laid out the gap between what countries promise and what they are actually prepared to do. With the window to keep warming below 1.5 degrees rapidly closing, the coming year should be spent on fixing what is broken",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/cop31-fossil-fuels-unmet-promises-climate-finance-action/article71741894.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "d05091565d",
+   "date": "2026-11-25",
+   "title": "Prey and water may be why tiger Explorer has stopped exploring in Andhra’s NTR district",
+   "summary": "The tiger is midway between the Nagarjunasagar-Srisailam Tiger Reserve and Tadoba and its next move cannot be predicted, says the DFO",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/prey-and-water-may-be-why-tiger-explorer-has-stopped-exploring-in-andhras-ntr-district/article71741124.ece",
+   "category": "Environment"
   },
   {
    "id": "45be7b10b3",
