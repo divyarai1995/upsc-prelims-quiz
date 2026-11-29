@@ -2,6 +2,132 @@
  "month": "2026-11",
  "briefs": [
   {
+   "id": "af011d5d27",
+   "date": "2026-11-29",
+   "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
+   "summary": "The Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, will significantly enlarge the electoral college that elects the President while preserving States’ relative weight; but with no corresponding expansion of the Rajya Sa…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "6f59e823ed",
+   "date": "2026-11-29",
+   "title": "CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore",
+   "summary": "The Comptroller and Auditor General of India says its audit interventions led to recoveries of ₹4,251.34 crore, and that data-led audit, including remote and hybrid audit, is now part of its standard approach",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "88191e5d71",
+   "date": "2026-11-29",
+   "title": "A dry spell for the folk",
+   "summary": "Drought, inflation and dwindling audiences have pushed Maharashtra’s tent Tamasha troupes into a financial crisis. Chinmay R. Gaikwad reports on how thousands of artistes and workers are struggling to sustain their livelihoods and keep the State’s tradition…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "86398462d4",
+   "date": "2026-11-29",
+   "title": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+   "summary": "Congress Parliamentary Party chief Sonia Gandhi will be part of the group travelling to Chennai and Mumbai, along with Trinamool Congress chief Mamata Banerjee and Samajwadi Party chief Akhilesh Yadav",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "a2ece9662d",
+   "date": "2026-11-29",
+   "title": "Surging prices, stagnant wages hit household budget",
+   "summary": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social unrest: an exclusive series from The Hin…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "09f4413fbb",
+   "date": "2026-11-29",
+   "title": "When transgender welfare initiatives run into social barriers",
+   "summary": "The Kozhikode Corporation’s inability to find a building for a shelter home for transgender persons, reportedly because of the unwillingness of private owners to rent out their premises, highlights the challenges in translating official welfare initiatives…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/kerala/when-transgender-welfare-initiatives-run-into-social-barriers/article71754425.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "d32a21cdbc",
+   "date": "2026-11-29",
+   "title": "Beyond words: ‘Changathi’ to help migrants master Malayalam",
+   "summary": "Nadapuram panchayat becomes first centre in Kozhikode to roll out the initiative, with 90 workers enrolled; four-month training programme aims to teach basic Malayalam reading and writing skills",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/kerala/beyond-words-changathi-to-help-migrants-master-malayalam/article71754559.ece",
+   "category": "Schemes & Initiatives"
+  },
+  {
+   "id": "f615e45253",
+   "date": "2026-11-29",
+   "title": "Iran urges Iraq to reject U.S. interference in cross-border trade",
+   "summary": "The U.S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "72c35f4e75",
+   "date": "2026-11-29",
+   "title": "Hackers got into U.S. Air Force cloud computing system, but critical parts not impacted: report",
+   "summary": "A recent series of hackings and outages raised new concerns about the fragility of the country's digital networks and the prospect of continued disruptions",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/hackers-got-into-us-air-force-cloud-computing-system-but-critical-parts-not-impacted-report/article71755763.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "e682952884",
+   "date": "2026-11-29",
+   "title": "RBI (Urban Co-operative Banks – Know Your Customer) Second Amendment Directions, 2026",
+   "summary": "RBI (Urban Co-operative Banks – Know Your Customer) Second Amendment Directions, 2026 TaxGuru",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVZEdEstb0thSGVSaEFkdkpPdW9SQ19mNjFYUm1sMmlCeV9WWG5jUGlnelBCN0pnNmphb1oxUmN3cE1IX01fUzdqT2Y2MUdkQTJqbkVzWTZFRlZyVWV2bHk4WmZVOUZ5bkZvQmdGVkRiakxreldnU25jd0hkQWpJZnVZaElnSTd0OEkxcTFQNHYwQQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "dfa4448878",
+   "date": "2026-11-29",
+   "title": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
+   "summary": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch Upstox",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzB0VHRPbThoR3IyMk0tUm5OMkJDRGkxb2hDd0xDTktmc05Xa1hlelRvbzAteW52Y0NVWGZGc2pwbzJ2cldVUjhtSXA5dXVST3RYeGhlcERBdG0zYXJpb2QwTl83U0F6YkdaVlJfMHBmV3diaTFaY2JsVzFrZXBLQ2hRM0dlT255amQ2c3lPTHg5YUlQMFByS202TlI1aThaTjF4dFVNLVJucUxxWlZsaWNnaE9JckpXcGxEMWpESW1JenZkTUJGU2ZmTTV2VTRHeGJVcHBnSF8wblFUOVhqdDJkS3U?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "f56d1eb83a",
+   "date": "2026-11-29",
+   "title": "Additional Amount Under Land Acquisition Act Runs From Local Public Notice: Supreme Court",
+   "summary": "Additional Amount Under Land Acquisition Act Runs From Local Public Notice: Supreme Court LawChakra",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02RVJWaGZUVWIzeWlyb1gwVWxGRVBrMjRXYXItNVl1aDNuZV9NQURrdFkwUjg2UC1ubGsyZkJOUVFuVG1NNGM5eGd1WWY3cXBQeU80WEVZd3Qtc09FLURvVUp4Y1RWZGVRYkE?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "a150ee1b2d",
+   "date": "2026-11-29",
+   "title": "ISRO Successfully Completes 200-Second Gas Generator Test For High-Thrust Methane Engine For Next Generation Launch Vehicle",
+   "summary": "ISRO Successfully Completes 200-Second Gas Generator Test For High-Thrust Methane Engine For Next Generation Launch Vehicle Swarajya",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGZwRXdZYkM3b29iVFl0a25tNVNQVEZqZkhxTHpXbklRQUJMLUZfZGRwQ3lub3gxRFZPMDY1WTZqNFY3NWRJaTdMVVJPZ1dxUWhaWVEtZzJxaC1tVG9VQVhwb3hwTThTQmpOTFJkMHFpblFyMDlRUHJMNG9DN3g0Ym5kR1MwRjd1dzFhU1VrWXZ5N0VrSDFiY21RTTlGNkltRHp6T0RrTkJKLVRncktSdjNuT2FSbDB3aFVfaGZ6TXNOOVlmN0N3ZlJLOWc4d2dEclJiTlg1dE1qeWZRcjZwMEUzbDNLdEHSAfcBQVVfeXFMT016MmxHUzdWSE8tdVpNY3MwV1JBaGNBLVhXRF9mT2J4VEh1UzBZakptMmVhUUM1ck5EZXdvcW1RM0tEV1VObGhodVN0MUJoNkZ0eGt0QWRKcTd1MjFMZkpXSVlXNjhva0w2anhwVnR0aExhR2w0bmlTNEJia0xKWURsNzFOOXJvZ1ZTT3pOTUtRWUNadDREUVE5SzBZVExqUzQtUWhoUHFlV1l0M3BMYm9rdVFPQ0NkSmU2UnAxMldFRHkwdmFBUGR2NG9kYmk0WmJJcFRzVmFDZDU4bHlyZ2puel9aeXZLVXZXRUk4OExUNUxHRm5RZw?oc=5",
+   "category": "Science & Tech"
+  },
+  {
+   "id": "b44f90699d",
+   "date": "2026-11-29",
+   "title": "India’s banks are financing a high-carbon future even as green loans rise, new report warns",
+   "summary": "India’s banks are financing a high-carbon future even as green loans rise, new report warns Counterview",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWJPeDJPLTIwS1U2aHVER1dLYmt5YlptS08tX1UxdnRMZ3NBUWN4Ny1ELWFPcS1PS05TOF9iek1qSlhwQjZfejh5cXZYVHBvOVR0TzBNOHBhUUd4RGlqeE16NjQ1OU1zR3lPeUszbzU0ZkIxX0FITGxVNXRVUUZjZnhyRExjdw?oc=5",
+   "category": "Economy"
+  },
+  {
    "id": "1b5daa609d",
    "date": "2026-11-28",
    "title": "INDIA bloc leaders meet at Kharge’s residence to discuss joint strategy ahead of Parliament’s special sitting",
@@ -207,6 +333,114 @@
    "source": "Google News · Environment",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVnEzYmlLNDBGTXZkeDZWWXZxS0tSVjFMNkVrRGNSS3JNVWlMLWhJOGMyWHVSYWhFTUhxNDR3cDE5ejNLY2pIaW82N2J2V3NZVW02T1QyNVU2bjdoVVZPVGpPMzRoMmtTOGVua0tWRFNRbUNRNkk0M2hhZXB2aGlsX0RoUl91N2FoUnJFcnRsVXRKSGo2Qm04MnFzbjJyTnJtWlROMGtQOVJRTWNwck5tTkplMzhTVThZT0ZQOVRiMlNmZ2U2eWVXZ1lBM2ZwbURLRmg2SUFvY3ltemhpZDRQN0Rn0gHnAUFVX3lxTFBYSnl1UTdIR2hVODk0Q0g5VHF3QklOSEJMTWZvNzhNV0pzR0xsMV8yRlFZNGNBTTVCYUhicTNqNUNMSTBCdDJ3ZWpuWXdFZFJlZlZWSks1bkNZU2YyQ2RFbkNrT2tlQ1VYclYwa093VjBmZ0FuaVZjajhoRF9nQVZLQkk0ZXkxb3BIanUtYTJLRVAyYVFpOGRVRzZMVGttNksxbDh5VDBEM0ktVmgwVmIweWZvRXA0WkhrS3dRbURuOEM5NUhJOUdGX05yWEVSR3B0RVFSc1pzSkQ4NnhZcThYQkx0dDdKVQ?oc=5",
    "category": "Economy"
+  },
+  {
+   "id": "f68f17294c",
+   "date": "2026-11-28",
+   "title": "Union Cabinet clears Constitution (132nd Amendment) Bill | Delimitation | Women’s reservation",
+   "summary": "Union Cabinet clears Constitution (132nd Amendment) Bill | Delimitation | Women’s reservation Manorama Yearbook",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOME54dzlQWnAzdDJST1pFVnZDdTBRM1FjckNHdzRDTlcyZ1ZRRTZPWTNnVlpSVkFveVlVTTBFYnhYclNGZVdpc3NVV2J0a0I0RU5CLUFBSGtXUHdXLUk3dnd0eHRXRjVmUlJGdXB0MFBRTWNuTzNyc3cxVUhPNnBDTXJSZFZzYUFaNWMyckxfcjhZQTZHMjN1TUpmbDFIOUwtVGU4UGVXQXhTYWZTRl9XcXlNYWJmV21qVlE?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "f06474aad5",
+   "date": "2026-11-28",
+   "title": "Cabinet Clears Delimitation Bills Lok Sabha Seats to Rise by 50 Womens Reservation Targeted for 2029",
+   "summary": "Cabinet Clears Delimitation Bills Lok Sabha Seats to Rise by 50 Womens Reservation Targeted for 2029 LawStreet Journal",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHhXNlY0WmkyRm5Gb0UtRWlyNGJ6TkNHNzVRN3Z5LTgwUGdRbDJQRHVyVTRtbUpBR3dWWHBCUkRpODlsRDFZX0k1Z0hpZ183cW1YXzhqR0FaNXhiMmdqb3ZQYzA5blFsWUM3azhnN1NBazdnNElfNHpxQ1FjaWRTdWVNNDlUSGxVTDRYRlBWdWh4VTZuRVBIalhtV0l1WExzSHBFSXlyOUVWTkE1UXMwLTNRdXRpT09sQzJNWEpENTBqNngyRUlHS0FDcw?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "111cc38961",
+   "date": "2026-11-28",
+   "title": "Rajnath Singh terms Union Cabinet's approval of 132nd Constitutional Amendment Bill a \"historic decision\"",
+   "summary": "Rajnath Singh terms Union Cabinet's approval of 132nd Constitutional Amendment Bill a \"historic decision\" ANI News",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcDViRGc1aGNRNGx1V0FjbjJLM19fNnN6amlMRzlOQ1BTT3REekU4LWFGbXhCUmNlZ2FfQWk0YVBHTm9ZMC1tVjd6NXRwR2U4QkJ3Y3JRUXRoQWFhclJ0cnZieTVNQ2duZkcxdThUcFdzZXRtUTBDYm9iT1NYcTFzUWhQQXBtWTdMRWd2NkhUeEIyXy1JY3ZuRTI0NjhLTlhKazlkUmw5S3FETEtvSy03Nm45T3g5MXZQZ1N4U3BieC1wZTJNS2JyM3lzYTYwNDVJS2hzbHk1WEJOOHdKNU5nbjF2eHNLTms3bjRidVlqYTVtdGZ3?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "13c2f4894a",
+   "date": "2026-11-28",
+   "title": "Cabinet clears India’s climate targets for 2031–35; emissions intensity cut target raised to 47%",
+   "summary": "Cabinet clears India’s climate targets for 2031–35; emissions intensity cut target raised to 47% DD News",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHJEQWZjNU1wclF1d1hGcURuZlNHbmpPRm1rOEtSQ3VxcEhDeWR5ajU3TkpzRTZpUlQxOE8ybVowbnBuODgyUFlWWFVPSlg4ZFpiMDcxY1V1X0YzcWFjNjE3d2drZm1vTEp3UlBOanJQLU5Ncmd3WDBQTl9hTmJxSGplODA0MWJfdi1aLVphNXBDVVhIYnB0Z3ZIQ1ExQk03Wnk3b1NVQzZnb2t3TlQxVTR4bWdRY2FpVHNN?oc=5",
+   "category": "Environment"
+  },
+  {
+   "id": "9fc6e12fb2",
+   "date": "2026-11-28",
+   "title": "Bangladesh deploys border guards across seven districts amid political unrest, says report",
+   "summary": "As many as 56 platoons have been deployed in Gopalganj, Hasina's home district, according to a report on the state-run BSS news agency",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/bangladesh-deploys-border-guards-across-seven-districts-amid-political-unrest-says-report/article71755287.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "10396b7ad8",
+   "date": "2026-11-28",
+   "title": "Rooftop solar surge: Why India wants discoms to adopt smart grid software",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-economics/rooftop-solar-surge-india-discoms-smart-grid-software-10982515/",
+   "category": "Environment"
+  },
+  {
+   "id": "f953c14e8e",
+   "date": "2026-11-28",
+   "title": "Delimitation debate: What is gerrymandering, and how can it tilt elections in a party’s favour?",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-politics/delimitation-bill-2026-gerrymandering-meaning-examples-india-us-elections-10982122/",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "ffb5f4441c",
+   "date": "2026-11-28",
+   "title": "India’s LNG imports could hit 8-month low in November: Why are shipments down?",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-economics/indias-lng-imports-could-hit-8-month-low-in-november-why-are-shipments-down-10981116/",
+   "category": "Economy"
+  },
+  {
+   "id": "65423b6b4b",
+   "date": "2026-11-28",
+   "title": "Why the health of State-level finances is worsening in India",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-economics/gdp-budget-state-finance-worsening-10981438/",
+   "category": "Health"
+  },
+  {
+   "id": "e3b1809a9d",
+   "date": "2026-11-28",
+   "title": "Gerrymandering to caste census: The unresolved questions in Centre’s fresh delimitation push",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-politics/delimitation-bill-opposition-concerns-gerrymandering-caste-census-parliament-10981694/",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "96b63eb8fb",
+   "date": "2026-11-28",
+   "title": "Centre weighs monthly subscription charges for Ayushman CAPF healthcare scheme",
+   "summary": "Centre weighs monthly subscription charges for Ayushman CAPF healthcare scheme The New Indian Express",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObHFvMkhJZWJzSlhVeW80NUlHejQxbHRuSFNJZHNseXY5OUJSRHloWHpfZndXZ21HbnEydmhOMXV5SHFSZGRqR3FnS0drTXZXMEcyWW9IZmNXVlIyQ0JKZ2VqZEZBYl91UE1iTUhjY2Y4QWJQM19mejJoOGNTR1AyUkRDaTRVaW82aURPUUFzSG5zOXFhUlNWa2d3NEplai1fR09Pa1pUVHVGdHJ0c2V3Y2NQaWlfZlZXNk5OVTdmSTFodkxDWEx6WdIB1gFBVV95cUxQdTk3aHhWTnpCd1hLRDdEaEhtZkFQaUU2eFMyZEtCamtPWHZ2eXdpUlBkUzhGdUhqbkNxcC1NNVV3NnRvVWV6MmtUWnZ1bWZHMUhkdW8tdHF3RjBvSXRBMDJnRXQ1NHRZeHdSMFEtcS1pZ19aaVFUWGppVURuUDFYcV8zYnlSa2JxUWZwZU84X1V0OXJvb3l5QmJHdHpZbmU2eEdCNVF3ZE5Fa2Fyb0ZXdEhWelo3bExNSTNLTzNkTjk3RGh3LVFCNVdtMzh3WHNKT2VDNXRR?oc=5",
+   "category": "Health"
+  },
+  {
+   "id": "143792724e",
+   "date": "2026-11-28",
+   "title": "'Constitutional remedy not another appeal': Supreme Court warns against using Article 32 to reopen settled cases",
+   "summary": "'Constitutional remedy not another appeal': Supreme Court warns against using Article 32 to reopen settled cases Deccan Herald",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa3dndFg3ZFhUc2x6VktBZEZzN3U3THRuZFRiY1h0b0dvRnZYa0JZcGlrZWNRUzlRSDZxRlpNcEJHdXhqUHZobWN5YXVjdmRfemcxcjhjenZadTF2S1JQTXVTN2s5MEkxTGRLaFhubmJHQXMyenltV0NFbGhMTE9weG9NRnRNZ3lwaHRmczg2X0tGWXdWYXNTZkQ4WTk4Z28yT3hJTXpnaEpjWHRxdEUtdm0yaXNCOWtLY0VhR3c1MDNPVHdmZjFyZDl4cU1BdUNKSkVuWjdQZklJNU8xQ3BoanpYOGYwSjg?oc=5",
+   "category": "Polity & Governance"
   },
   {
    "id": "34cf07f23a",
@@ -459,6 +693,42 @@
    "source": "Google News · Environment",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnRRUFpaQkdMMkJhdEVzNGU2X2Y5ejFFVHBkajF3MW9RX2RmNVFPWGdmdXA5bTRieV9SSFFHSkM0YmZCcUlUTVhZS2xQSWtZUjdhM1lKZzlmLXBqdVlqWkpzQXh5TTgtLXc3Ui1RdGg3bHk1eEpfYlRDMzdfQnZKNVpydkJIVTR6QkY5dWxJQQ?oc=5",
    "category": "Environment"
+  },
+  {
+   "id": "7e02dc1a71",
+   "date": "2026-11-27",
+   "title": "How delimitation will change political representation in India",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-politics/delimitation-bill-2026-womens-reservation-lok-sabha-seat-hike-explained-10981132/",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "bf4f04beb5",
+   "date": "2026-11-27",
+   "title": "Tata Steel-APL Apollo deal: Why SEBI is reviewing the Rs 28,000-crore deal",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/explained-economics/tata-steel-apl-apollo-deal-sebi-review-valuation-shareholder-concerns-10980963/",
+   "category": "Economy"
+  },
+  {
+   "id": "8453711528",
+   "date": "2026-11-27",
+   "title": "Mapping Bengaluru, Shimla to plan India’s cities better: 3 spacetech startups will show and tell",
+   "summary": "",
+   "source": "Indian Express · Explained",
+   "url": "https://indianexpress.com/article/explained/bangalore-shimla-planning-india-cities-space-startups-10980856/",
+   "category": "Science & Tech"
+  },
+  {
+   "id": "79c0922130",
+   "date": "2026-11-27",
+   "title": "Dr. Ambedkar Medical Aid Scheme Provides Financial Assistance of up to ₹ 3.50 Lakh to SC and ST Patients for Treatment of Life-Threatening Diseases",
+   "summary": "Dr. Ambedkar Medical Aid Scheme Provides Financial Assistance of up to ₹ 3.50 Lakh to SC and ST Patients for Treatment of Life-Threatening Diseases www.pib.gov.in",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56enRuTUhoREw2azdmUE4tMVQ1blZTN0ZocWthU3c4a2lJOGtZcDRyczcxSmg1cmtjekR1MHB1SktzM2FVbVB4MVN0djFkZ2lIUW9ucC1qOUZ2cE9tb2VRcWFFeUJHWmp5ejd1UDExdUFYdHUtTmY0T3Rn?oc=5",
+   "category": "Health"
   },
   {
    "id": "57a5699ebe",
