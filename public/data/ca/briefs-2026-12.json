@@ -2,6 +2,267 @@
  "month": "2026-12",
  "briefs": [
   {
+   "id": "1c00ef01cd",
+   "date": "2026-12-14",
+   "title": "Why the RBI may raise rates further",
+   "summary": "RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carryin…",
+   "source": "The Hindu · Economy",
+   "url": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "461fc032e2",
+   "date": "2026-12-14",
+   "title": "BJP asks Karnataka Governor to withhold four Bills passed during Winter Session at Belagavi",
+   "summary": "BJP argues that the four Bills, passed amidst din in the legislature, are marked by ‘serious constitutional infirmities, disproportionate restrictions on fundamental rights, and severe threats to civil liberties and rural livelihoods’",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/karnataka/bjp-asks-karnataka-governor-to-withhold-four-bills-passed-in-winter-session-at-belagavi/article71813475.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "d34a120356",
+   "date": "2026-12-14",
+   "title": "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
+   "summary": "We regret to observe that the Board has failed in its statutory as well as constitutional duty to protect the environment, says the Bench",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "f014faec5a",
+   "date": "2026-12-14",
+   "title": "GST input tax credit: Supreme Court reiterates Safari Retreats ruling; what businesses should know - CNBC TV18",
+   "summary": "GST input tax credit: Supreme Court reiterates Safari Retreats ruling; what businesses should know - CNBC TV18 LinkedIn",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3U3RVJsalVjTkNCZ1RINEhQNXR1THYzUTctT2dUTlo5RGpvcktwNjdBdHVqUS1zc2FJUEtPSTB3aE82WTRTdkNZLWQtRUFtdjVQX1RBa1F3RUQ2T1dMa0U0MFN0NXpxSGpqY0dEdHIxMW9iVmdUQVJ6SG9IclhueGtYUHdZdEFmdkZHN2NzcVhYMFdTMVYyWjFmUlBhdFplWUxqb21HNjVxYndVRmVYRmVBZTluNmthbUphZQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "14973b46bf",
+   "date": "2026-12-14",
+   "title": "Supreme Court Schedules Final Hearing on ITC Denial Under Section 16(2)(c) of CGST Act",
+   "summary": "Supreme Court Schedules Final Hearing on ITC Denial Under Section 16(2)(c) of CGST Act SAG Infotech Official Tax Blog",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2MyLXlzbUpJQzNsQVNvS2xndWNSczhGYVBUZTR2VkNZR3gxcThVLUR3RG1teEhUc0QwaWVBLXV5OGt4V0FydEFmTVFMeFB4aVJBSFhIR09ocGphTmdDV2k2TDBuS2lZNzloMUhLY19yR1BMVVN0Rng3MC1OSHAwSFk4WWtCWE04REx5LWhXaUt0aEhGWU8ybmhyMURYaFRxcGI0?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "714e1c1c8f",
+   "date": "2026-12-14",
+   "title": "Scientists surveying India's reefs find a new coral species 35 meters below the surface",
+   "summary": "Scientists surveying India's reefs find a new coral species 35 meters below the surface The Cool Down",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZVZVRDYyUFVtZ0dFYVg2ZTROQV9CeHlyY19wVXNMVTFGX3hLcHh5cE5SV0hpNVNlbHcwYXphLTYtTUQ0M1dXdUptZl9VcmFOeDVTWEV5VVV3LW5IYXo4NHVxcDE3Wk9MZUtvTUtVVGVxSTJCdVE3cVZveV9DTm9GaVo3ZU9zMnc?oc=5",
+   "category": "Environment"
+  },
+  {
+   "id": "ae897f8591",
+   "date": "2026-12-14",
+   "title": "The man who gave India’s frogs a voice: How DU professor braved snakebites, captivity and monsoon forests to give 119 species an identity",
+   "summary": "The man who gave India’s frogs a voice: How DU professor braved snakebites, captivity and monsoon forests to give 119 species an identity The Times of India",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVQxeGtXd1k4a2pINjRLYlZOTUpTUDFENzBZTUtSVG04MEV2UFJUQi1qRVlsR3NETlp1Y0NEUmN3c0FBR2g4aTR5YWtZcnI0SjFmYVFhX21fT2NCeENDSHV2dEJfY1lfUkJhWDRMeG1XRU1oeVpWbDE4ZmZfbDlCRTUzeGRtOVJtYTgyaVFnSXFld3hsbmUxYlltbmJKSnI1clREWGlWWUIzUk5QUTNLQ2RvUFk4MUZVazZkTg?oc=5",
+   "category": "Environment"
+  },
+  {
+   "id": "34bcf516c3",
+   "date": "2026-12-14",
+   "title": "Indian-American singer Falu looks forward to G20 Summit's discussions on climate change, AI",
+   "summary": "Indian-American singer Falu looks forward to G20 Summit's discussions on climate change, AI Dailyhunt",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY01pdEV6SV9ZSzdTeWROZm9GMnNtQmQwaGtpM1lDN09HVlo0T2Vudlk4QXIwSTNLcTFrTGtrNjFjT3M3OHc0azlEQkNqODF4LWYxamExVlQxTTZtdXNBX3lrZHVKbTIwT0lBVE1mNUdOWXRvRUxDTlhWZDdFTkRfUXhkX1B0OEdLS29zc0xQQjljd2xUUWpkTzRqMS1CeWgzMVVWN055aWJRNlBYTjRBYXBORDJJeWNMYmRqZnVyX2NJNnhxbFVEZU5YWGdiZjB1SUZwWWNHU01rNU11cWRUTFdtaXlucWhZZnVheDRZZEtjY1dLMENJQUJ1bUFNZUt1MmtBSA?oc=5",
+   "category": "International Relations"
+  },
+  {
+   "id": "3b1b0e9dcf",
+   "date": "2026-12-14",
+   "title": "Indian-American singer Falu looks forward to G20 Summit discussions on climate and AI",
+   "summary": "Indian-American singer Falu looks forward to G20 Summit discussions on climate and AI Lokmat Times",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYm5oVHhNNmNTSE9GSy01a1ZZcFQwZTVZcGpDNEpiZ29sX1YzS0xWOE1lWDFXWUg2TDhNOERjU1JNTE03aTFVVzhFSTZxT3FXN3BCQjR0UlFXcFdFTzgwc2NPNV92MFFVSVhTbmVod2pIZTRPRVM0YVpJanJpTGFuandZOGM4aXhNMG5IU3h6QmF1bWQ4YmtsazlBMkZaS2xXWFV2VjI2TWRMZ0JUdHowM19naFVaSXhFRzBwUGdpTjNTN2ZOamhRVUZzWldTVXNMS1BB0gHYAUFVX3lxTE1IeWREV0pmV3FYeTZ2THJKUzlaWmNoamZNcVFHN2IzWFhLTV9ucFJGWk5lWl9HV2RySG5UalkzUzR2UGN5M3FnYkJMTmRBWUt2R0RzRVllWFZibGR2ZWZrSkxBMnhnSHEydVJoS1NOTFNhWTRUTmYxbjBDc295eVhMdTBBdllnUmo0Skk5UzMzNnc4U3YtUDUwVlpHalJRZklCTUxOM0VmUzlvU19FdDhMQ0dXVWtUUk1mQk1rWFdGME1qelcxLTVadzNVekp1dDNXMFFZUW8wTw?oc=5",
+   "category": "International Relations"
+  },
+  {
+   "id": "c91ff08e70",
+   "date": "2026-12-14",
+   "title": "A year of gains and gales for NDA government in Andhra Pradesh",
+   "summary": "Amaravati gets statutory backing, investments worth ₹9.8 lakh crore are pledged and the NDA sweeps urban polls, even as drought and twin cyclones batter the farm sector",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-of-gains-and-gales-for-nda-government-in-andhra-pradesh/article71813762.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "4c335fbedd",
+   "date": "2026-12-14",
+   "title": "Navy chief, Japan's Admiral Saito explore avenues to bolster maritime cooperation",
+   "summary": "Admiral Saito, who is on an official visit to India from December 13 to 17, held discussions with Admiral Swaminathan on maritime security and various aspects of navy-to-navy cooperation",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece",
+   "category": "International Relations"
+  },
+  {
+   "id": "570e79fde7",
+   "date": "2026-12-14",
+   "title": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
+   "summary": "G20 Miami summit: Attending leaders, agenda on AI, trade, Ukraine, Putin via Zoom, and security–venue controversies at Trump’s Doral resort",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
+   "category": "International Relations"
+  },
+  {
+   "id": "be6ea08523",
+   "date": "2026-12-14",
+   "title": "PM Modi four-nation tour highlights: PM Modi holds bilateral meeting with U.K. Prime Minister Andy Burnham",
+   "summary": "PM Modi will spend the next two days in Miami attending the 21st G20 summit",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+   "category": "International Relations"
+  },
+  {
+   "id": "3f7d2ae749",
+   "date": "2026-12-14",
+   "title": "Why the world needs a treaty on autonomous weapons, even without a consensus",
+   "summary": "The failure of the Convention on Certain Conventional Weapons to initiate negotiations on a binding treaty on lethal autonomous weapons shows how strategic interests of powerful countries are delaying accountability norms; states must explore alternatives i…",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/why-the-world-needs-a-treaty-on-autonomous-weapons-even-without-a-consensus/article71810726.ece",
+   "category": "International Relations"
+  },
+  {
+   "id": "858287d458",
+   "date": "2026-12-14",
+   "title": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+   "summary": "However, a government study also shows that the majority of product lines where volume data is available saw growth in the quantity being exported, showing growth is not just price-led",
+   "source": "The Hindu · Economy",
+   "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "9c0372db7e",
+   "date": "2026-12-14",
+   "title": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
+   "summary": "Scientists argue that in cases such as tiger GFD-22, keeping them alive in dank enclosures is both cruel and is of no conservation value",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "49e036cc01",
+   "date": "2026-12-14",
+   "title": "Baba Kalyani Family Dispute : Supreme Court Proposes To Appoint Ex-CJI As Arbitrator",
+   "summary": "Baba Kalyani Family Dispute : Supreme Court Proposes To Appoint Ex-CJI As Arbitrator Live Law",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQLVcxVjBXZ0dmRm15NTBQV3VRVzVQallyaXpHY1A4b2I4UElQN1dpOWRWbm84N2NBUDBsS0xTNnlpMEVrX25DWlVPTUdOSkRhWjZfSUdsQ0lWR2sxX3ZMSDZtUTVpVW9rT0p6Yk9sdmtaSHNJZHFQMEYwdzZibU4xei1sYmRKbEdSYll0bXd0dWE5SjUwNzFvYXJKZUpzc19wZFIxYkdVazVEZW8zV1E1SzNIZWdYMnUtb0pVT3FibGQzanNiRG9RRGU5TGN2YVJydlBEaDVFLWlEYmFHMkpQQ3dQMHFKM0QwUTJoRmQ4cmJ3dHBfZEExVjI3a0RHa1hsU1Vib2RIcEZzN3lTa0lRTEZxTnhWTFAtZEZEU2ZGd9IBnwJBVV95cUxQLVcxVjBXZ0dmRm15NTBQV3VRVzVQallyaXpHY1A4b2I4UElQN1dpOWRWbm84N2NBUDBsS0xTNnlpMEVrX25DWlVPTUdOSkRhWjZfSUdsQ0lWR2sxX3ZMSDZtUTVpVW9rT0p6Yk9sdmtaSHNJZHFQMEYwdzZibU4xei1sYmRKbEdSYll0bXd0dWE5SjUwNzFvYXJKZUpzc19wZFIxYkdVazVEZW8zV1E1SzNIZWdYMnUtb0pVT3FibGQzanNiRG9RRGU5TGN2YVJydlBEaDVFLWlEYmFHMkpQQ3dQMHFKM0QwUTJoRmQ4cmJ3dHBfZEExVjI3a0RHa1hsU1Vib2RIcEZzN3lTa0lRTEZxTnhWTFAtZEZEU2ZGdw?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "fedf237c9a",
+   "date": "2026-12-14",
+   "title": "Supreme Court Seeks Reports From Uttar Pradesh On Illegal Constructions In Greater Noida, Ghaziabad &...",
+   "summary": "Supreme Court Seeks Reports From Uttar Pradesh On Illegal Constructions In Greater Noida, Ghaziabad &... Live Law",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTm9MUUEzWFN5UXkzei1hcmVMREhuRDFkd3dqejlUQmR2V0hYZEZxdE1SWGV3ZDVOQWFPbm01V0NRVVZKaWZJQmhkamtzUmhmMF9RdGM4cy11anNoQWVsRFJLY05pTVFKS3QydC1IdDNlVHRCLWl2NlpnOW9JZ1doTGMxVzdaeXdzbHhuczNXMHNtNWhRdnFGWUs5VTlkZDFXU2QyVklHbHE5TnNtRkHSAa4BQVVfeXFMT05vTFFBM1hTeVF5M3otYXJlTERIbkQxZHd3ano5VEJkdldIWGRGcXRNUlhld2Q1TkFhT25tNVdDUVVWSmlmSUJoZGprc1JoZjBfUXRjOHMtdWpzaEFlbERSS2NOaU1RSkt0MnQtSHQzZVR0Qi1pdjZaZzlvSWdXaExjMVc3Wnl3c2x4bnMzVzBzbTVoUXZxRllLOVU5ZGQxV1NkMlZJR2xxOU5zbUZB?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "67253d384d",
+   "date": "2026-12-14",
+   "title": "Assam cabinet approves farm loan settlement scheme, 3.5 lakh farmers to benefit",
+   "summary": "Assam cabinet approves farm loan settlement scheme, 3.5 lakh farmers to benefit ET Government",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQzJzQXI3WnVuQ3Y5bDZGSzhVMTFLeVJDMlRkb2R3cHdLYi04aFlHZkR3dW5uRXRwbk5paWdwLW4tVlNaa2hLV2VUd0JQbGc0OGk3VldnQktkbDY1Y21jRzd2TldvYU5RLTAxWkhZQTdNTnNaMTdrdTNDQmJ2UkZrLUtRSnpmNjlmcm40bWFsdHBPcEMxNFpGUDd2ZzVrTGM5SFNyMWlsM0REOHljY094UG82TW9OUFpqcVg1VUdWTXl4QkJTb1dGZFFpVGg0cXE5bUM4SENvWXNlQ3dCeWh2Z3hCWFRSYnfSAewBQVVfeXFMT3pDNVdpTlBwWEx0cFUwZE5XeldDLTAyRmk4ZGNYZk54RzBvY3RTUG82LVN5VzFnMi1jM29JTkdyMVhfM2pscTlzLUhqOEhhNlhON24yRE5ZcnJ6WktsdV9Gcm1pTExlRndqRTNOazk1VVQ2MTg3R0NPWUw3Ymw0eEF3N3AzTzdmak9iMXJ1aGFHZ3hnTzZuZTVaeWtKdnJEdVFldWRVV1VsWHF3SUVOLU1vVkhRZHpYTEN5eWdlRjlMbUZXTzZsQnBTeUdTZldRb2lFa29zSF9KVjlJMlZtMDRqazYwTWFWTS02emE?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "db64b340be",
+   "date": "2026-12-14",
+   "title": "India’s swaps market signals RBI may be done raising rates: report",
+   "summary": "India’s swaps market signals RBI may be done raising rates: report PRESS Insider",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXRkSlNZcU1QTzY3UlY3OUJaV094VmNLUFdXVHl1SE1WZHBVZlA1a1JaTnRPVGgxS3NIOTZhYk9XOHFIT0NkLUtyaDRDZGdEMzRkZkdnd3dGRy1RSzVXalJySjQxbDZXQzE4alI2cDhmTTNFUHFqYWRScUtmcWE0NzZFM2dlNC1hTlJ1Z2tpdGFpZVVydkxOQzc2ZVFYS1RM?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "52504e2bde",
+   "date": "2026-12-14",
+   "title": "Retail inflation hits 6.17 pc in November, breaches RBI ceiling again",
+   "summary": "Retail inflation hits 6.17 pc in November, breaches RBI ceiling again The Federal",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnFUbUpUYkc3dzhBLXJjalFhN3VmVmNkYjFieFBlc3ZneVlic19oZWppdFFMaG9fZmV4eXNOSWc3VmluOUdmeWI2MmxpUHIzTDNzM0dNLUxoSFFfUXJQMG9QZ2JEdzZvXy13VUc2Vmg4T0I2MG55SXFvTkhYRG9HQXZSLTItdUs0UHZv?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "2b3a6d006e",
+   "date": "2026-12-14",
+   "title": "Supreme Court Pulls Up CBI Over Probe into Alleged Subvention Scheme Fraud, Questions Focus on Junior Bank Officials",
+   "summary": "Supreme Court Pulls Up CBI Over Probe into Alleged Subvention Scheme Fraud, Questions Focus on Junior Bank Officials Hindusthan Samachar English",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3RTOW40VVJtVHhDMHJuRWVTR19EMDZoMU9FcFRRZmtiTjN2R0FORDFfcEdXTmNaZGdoel9Ga2c4MnNRUmpyMnpJdjhscmo4MFlOcjlzWXZWN29xeUZRdWszUDJCdlBVOVM2UGNQNDhZTGRfZ2hJdi14cTl0cktBaldVbnJGZ1dzZWlMYUVURjd5dGM?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "09bfbbeda1",
+   "date": "2026-12-14",
+   "title": "Kalyani family inheritance dispute: Supreme Court proposes former CJI as arbitrator",
+   "summary": "Kalyani family inheritance dispute: Supreme Court proposes former CJI as arbitrator BusinessLine",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcVZiUkJoZ0tST25ISWFTVGljT1FGWmxQUXVfTFAwc2ExWkltY0RlMS1jS2tQZVJVbVFXWE91bGtEejhqbTVJNkNJQjloYldONER5bzhwR3EwMFNNdFhVQkZTLTVuYlR6WHVKTGptdkdGbUJKVVhWYTRPRmJ3aFlIb3NwLTVJc1Ywb0ZVdzhxNmNpQzRvcFR3TFV4TU5MUmpFMFhWY2FrVUp2Y2JodGJoSVJmSFFzcC12NTJvWE11MHlZUEhUYksxWVFjbWtCcFRhLXNlMU1nS194WUtZVmhULV9SMHFsZzN1NEHSAfABQVVfeXFMT29nd1pZckJEeHBTeUtkQUMtSkphdXJKU2EyeGg1ZUo2VUgybXBWOG92azNxTXpQaWU4cURCc2FtVUIwSExiT3BRbkk3eHRZYzNOeTk4ZWFaaFY3MVdGUjZJcERsUUN0Tng3dVI4VUkwRHZQSW1aYVg0MV85OVVYbVdKRTdHS1cyYWIxdXd5b2JYMEpxZm14dzQxWVhFd1FrVUFPZFp1dXVuZEtxVGc3SjQtdEhLdWxfc2dma0lSczRhVW83MFpkeGRBX0xoajVWVXh2OXBLTlFxSWpuR1QwS1MxanlEVjNVWGZzS0FrbXlh?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "53aaa910fe",
+   "date": "2026-12-14",
+   "title": "Navodaya row: Tamil Nadu ties land with language as Centre accuses State of non-cooperation",
+   "summary": "State takes firm stand that contribution of ‘so much’ valuable public land automatically made it an ‘equity partner’ in every Navodaya Vidyalaya established on its property, which meant every school must comply with the Tamil Nadu Tamil Learning Act, 2006;…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/navodaya-row-tamil-nadu-ties-land-with-language-as-centre-accuses-state-of-non-cooperation/article71813624.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "2364065d42",
+   "date": "2026-12-14",
+   "title": "Kumki elephants sent back as Operation Gaja remains suspended",
+   "summary": "Forest Minister Ramalinga Reddy suspended the operation following the death of the tusker Pencil Kore",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/karnataka/kumki-elephants-sent-back-as-operation-gaja-remains-suspended/article71814412.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "694aaf38a0",
+   "date": "2026-12-14",
+   "title": "Annamayya district bags national award for water resource management",
+   "summary": "The achievement at the 7th National Water Awards 2026 comes after a series of initiatives under the ‘Jaldhara-Jalaharathi’ programme; according to district administration, groundwater levels rose by 8.59 metres within five months, while 962 minor irrigation…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/annamayya-district-bags-national-award-for-water-resource-management/article71814432.ece",
+   "category": "Schemes & Initiatives"
+  },
+  {
+   "id": "1548690647",
+   "date": "2026-12-14",
+   "title": "Not possible to give permanent appointment to special educators under current conditions: Minister",
+   "summary": "The government is examining a proposal by the Director of General Education for implementing the Supreme Court directive on permanent appointment of special educators",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/kerala/not-possible-to-give-permanent-appointment-to-special-educators-under-current-conditions-minister/article71814282.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "354f03d489",
+   "date": "2026-12-14",
+   "title": "Andhra Pradesh to set up Yoga and Naturopathy Parishad",
+   "summary": "New institution to promote research, education and training, and coordinate programmes to prevent lifestyle diseases across the State",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-set-up-yoga-and-naturopathy-parishad/article71814532.ece",
+   "category": "Schemes & Initiatives"
+  },
+  {
+   "id": "d39231fcf7",
+   "date": "2026-12-14",
+   "title": "CISF seizes 408 tonnes of illegally stored coal in Jharkhand",
+   "summary": "The coal was hidden across the Gopo Dhawaiya panchayat and Barkipannu Dudhmatiya forest area",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/jharkhand/cisf-seizes-408-tonnes-of-illegally-stored-coal-in-jharkhand/article71814184.ece",
+   "category": "Polity & Governance"
+  },
+  {
    "id": "50d9d4b44a",
    "date": "2026-12-13",
    "title": "Karnataka Forest Minister urged to notify Pushpagiri Wildlife Sanctuary expansion to reduce human-elephant conflicts in Malnad region",
@@ -234,6 +495,15 @@
    "source": "Google News · Policy",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODdwbzBZLWVjNTZWb25KMFc3dG1lZ2xLb0xfbHJLUjI4aG1QdTczdUk4M1dVdFdhb2NRR1IyWGZuWEh5NUlBOFFuODVfY01hX3hsd0JkVm1XYklma015QjFwUTFTWWNiQ1ZpU3Baa3g1U24xWVFqYUVkUDRMUWZidklrdjAzQjhzVEpTbzBYaEZtQ01wbVhzOXZXZDRJX19NQy1DS1A2NkJkckp1TGF5dks1RlFyUkdiaE9CR1M4R1VySW5qSWRuMNIBzgFBVV95cUxOSDIyMzhybzZmZmFfMnZ0VExaMVc1dGliUEJBbHFLQjRNaFJvRk02Qld6elFDVk93akdhN2NzVE9uczdpeVR1WGl5Vnd6anlUTnpTWk4wTTZ1OTNkVVd4VVhDV3BjTklhWGNkQmprV3pNcFJuMnRGbGVSa29FUlJLQjRyN0R5eWFibGc1UDlnby1vRlVHQktsVHQxcWZjWF9Sa1FNRi1kTk5lZUNwTGpiejFHVkQwVGZzQjl6cllVcXVOeThWYzV5SDA5VEl1QQ?oc=5",
    "category": "Economy"
+  },
+  {
+   "id": "0da8cd6182",
+   "date": "2026-12-13",
+   "title": "Our ancestors dodged an ape retrovirus, leaving a neural gene switched on",
+   "summary": "Chimpanzees are our closest living evolutionary relatives. When we share over 96% of our DNA that codes for proteins with chimpanzees, why are our brains larger, more complex, and cognitively more capable? An ancient virus may have made a difference, new re…",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece",
+   "category": "Science & Tech"
   },
   {
    "id": "726d3577ae",
