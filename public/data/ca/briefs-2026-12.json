@@ -2,6 +2,105 @@
  "month": "2026-12",
  "briefs": [
   {
+   "id": "fda8081864",
+   "date": "2026-12-20",
+   "title": "Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
+   "summary": "",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/medical-equipment-irregularities-case-allahabad-high-court-directs-registrar-general-to-keep-bhu-enquiry-reports-in-custody/article71837467.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "ba077ae354",
+   "date": "2026-12-20",
+   "title": "All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
+   "summary": "The meeting is being chaired by Defence Minister Rajnath Singh and was convened by Parliamentary Affairs Minister Kiren Rijiju",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "72be3c9834",
+   "date": "2026-12-20",
+   "title": "Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
+   "summary": "Fair and reasonable criticism of a court is permitted under Article 19(1)(a) of the Constitution of India, which guarantees the fundamental right to freedom of speech and expression. However, freedom of speech is not absolute; Article 19(2) allows the state…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "7ce0a36587",
+   "date": "2026-12-20",
+   "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+   "summary": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+   "category": "Schemes & Initiatives"
+  },
+  {
+   "id": "b781ed83d4",
+   "date": "2026-12-20",
+   "title": "INLD leader Sampat Singh accuses Haryana BJP of regional bias in doctors’ pay",
+   "summary": "While welcoming better remuneration for faculty at Karnal to help retain medical talent, he alleged that the selective implementation of the package amounted to regional favouritism at the cost of public healthcare.",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/cities/Delhi/inld-leader-sampat-singh-accuses-haryana-bjp-of-regional-bias-in-doctors-pay/article71835674.ece",
+   "category": "Health"
+  },
+  {
+   "id": "6aa619579e",
+   "date": "2026-12-20",
+   "title": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+   "summary": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "88b66648ff",
+   "date": "2026-12-20",
+   "title": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
+   "summary": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity this year",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "f5fd8eeec6",
+   "date": "2026-12-20",
+   "title": "Cyberfraud At Bank of Maharashtra: BCCI, State Scheme Accounts Hit — Here's What Happened",
+   "summary": "Cyberfraud At Bank of Maharashtra: BCCI, State Scheme Accounts Hit — Here's What Happened NDTV Profit",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkwxR1ZMOV9PQktlNnpVWm9XTjZDQ00zRVUxdHE5QlZZR0dJbWcteHF2ZDhnQnJESW1lNFI0bEw1dnRVeUQzUHllcXUzc0VueHJpOVZYaGpYNkx5X0cyNXZMdDVYX0ZUdEEyM041N0s1WjJsMUpUVEhoazlsYXMwX3hOaHg3bndGaFJDb2puMnFPeHRLRXNpSFFQNW9yV2Z0R0l0MHBVWWd4UHJoWVRrUFNfdWpYUTZmM3lvT2pjQ1ZlUzZGWW9V?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "8b20ca4fa8",
+   "date": "2026-12-20",
+   "title": "RBI Governor calls for expanding banking, insurance and pension coverage to underserved sections",
+   "summary": "RBI Governor calls for expanding banking, insurance and pension coverage to underserved sections Asia Insurance Post",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yUjZfNlJmc0NXWk1RVGs5ckM4alJuQzdYTEN5RWJucVlXQzBMdFZZeW1hREhNbWplQ1lPTXd6SXVNZGtMNTByV1FCRjdJVkhKX05YN2g0SQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "4c2780669a",
+   "date": "2026-12-20",
+   "title": "Bank of Maharashtra Cyber Attack: ₹88 Crore from Govt Scheme, ₹3.5 Crore from BCCI Account Siphoned Off",
+   "summary": "Bank of Maharashtra Cyber Attack: ₹88 Crore from Govt Scheme, ₹3.5 Crore from BCCI Account Siphoned Off Gujarat Samachar",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUmE1cWdMWXZXWnhRcUc1aVM0cUdScFVoQ0lKb05oUlkyRXQ0cDNjNFphSDNlNEd4VWVrQy1aazdhZEN5ZEEzeDZXc29RN051T21nZ0k3Z0JzUEd6MFFjMmFDTXBTT29fQVY4c3dxNnpBdmRTX2dYVjZvU3VUSWpYZ2N3VFNDSTgzSEhjUGRMSkdaWHpDVHR3d1piakhhaG4zemFGUkpRTlB2WS1oVXZiZ202TDE2eDZWSDVQU2M0N01aVFRjVjY3TkhtMW9LMzVGWFNKODdtc2FGMXgwQ1ZDanQwQnZwYWlvVXlkZ213dkNPd3Uwbjlr?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "1e9af34acb",
+   "date": "2026-12-20",
+   "title": "Rs 92 Crore Siphoned From BCCI, State Scheme Accounts As Cyberattack Hits Bank Of Maharashtra",
+   "summary": "Rs 92 Crore Siphoned From BCCI, State Scheme Accounts As Cyberattack Hits Bank Of Maharashtra News18",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOXzBzY1lnaHhhMkwyQmxUa1N6Ni1NdkFsZXIxcmJLQ0pTNFNFV0VqYmdGTHpPcVQzaU5EbkUwZGFwZXdaWTdidTlLVVlPeEdRX3dmNjhMcE1udVhJWWpaV0swdG5laGNaR0ZHUFo0UmNFQVM3SHZWblVuMWF0dGdLd3FJWnBWajZ5bmd6MFZiTXc4R0RiUUYwR2tkQ1lGWTVXMXBNV3g3OWo4NmZWTDJWYldzNHlZcFdMMGU0ZmwtOVJnekRxUGxBQ1RuTV93elRpQUpxNW82WW9Bd9IB3wFBVV95cUxOeU5xWGNIZGgtTXpnS3owWUtwbm1lOHVzS2VuajFiN3VpTlA1RmM2NVVSLW1RY01LUDVaUVZONWdmeFBYNkFjZU9UUXFUTjdkOTRhTlQ1SVNXbkIyRWRJOHFUbU04OEhLbVlSVDlibU9kLWdCa1Zuc3RUSS1sMWZVWGtVME55UG5iZ1lMdTRETFZ3ZnVaZWRCU0RXX1lDZjhZSmxURTVBeWJKNjVBWExWOGQ4c1U0ZXRBd0NUSWRXazZaMW9tR0xveEQxSWhjR2lKbV8zdHowd0VXT0ozYzdV?oc=5",
+   "category": "Economy"
+  },
+  {
    "id": "0fd051a404",
    "date": "2026-12-19",
    "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
@@ -126,6 +225,168 @@
    "source": "Google News · Policy",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmJLWEtmNUNiVnM0azJTTmtWY3Rac0NwNlk1WXhpOXBRaXgxSFVlLUFVdFNob3lKdlFwcEhmd0hBMnE1U2JZYXdrMkttUGRoby1BYktvRkRkY1BRS3p2aVJuUVhvRVExcExfWlprX1RXQ0dMYjlscHpXQnl2a21sYmd3dFA?oc=5",
    "category": "Economy"
+  },
+  {
+   "id": "2380248860",
+   "date": "2026-12-19",
+   "title": "Bank of Maharashtra reports cyber incident as RBI Governor flags need for stronger banking security",
+   "summary": "Bank of Maharashtra reports cyber incident as RBI Governor flags need for stronger banking security Fortune India",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjd5T0tPY2d2U0tVenFqVTNhYy1LOV9yLXR6U2NNVlFzTWhBdGNlUW1SVmRvSG1WX3QzX2MyeDE2WnJnR2FRSnJFb2JLR3VncGJsWW40Q3RxRzZESDlNa1RuWGJuRW5ZS1gyVEZCYllBOXJEaEJsX3JxdlVQQUJOUkJ4SGRxLUQ3aTVIaFZGSnZHLWEya1VyLTF4dUtwV0pYb0lGYS1yLUZKM21qTE05dURBSEhtUWZSQ3NhSUlwQ1ZneloyZ2l6LUNIcnpSWWR0M1J4M0xWdFhZc1hJQm1PMmRxa9IB8AFBVV95cUxQbFAyQU9JRGhMM0hkdWg0cHkzVWYzZVhranpNWGdpc29US082b1hnLVJhdzFDdTNZXzFSeHhEc0V5YVFveTRZbjdQTzJDUUk5OHVnWlA2V1FQejFIa1BIaTJ3djl4WXRiYmZRWTAwTUlMREY1Vm9YRHh0LTVwRDMySHpiVHJVa1hJSHI4T3g4NUNWRktnZUdjR1BROGNHRHM0ZlNabVk3YmdwcUxxSmxrOFk5dnVQdGpRUU02WENXdkkzdk5XQkQ0QmFqaTJpRk51QjBIRk5wNFJMUGtXMFhXaTF0d2RkcUtaSDVNMWhEWHM?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "26a36376d9",
+   "date": "2026-12-19",
+   "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+   "summary": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
+   "source": "The Hindu · Economy",
+   "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "aea4802908",
+   "date": "2026-12-19",
+   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+   "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+   "category": "Science & Tech"
+  },
+  {
+   "id": "abab74fa93",
+   "date": "2026-12-19",
+   "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
+   "summary": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says TradingView",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFJpZi1Mb1FKQ3hldWgzekFQLThCU2Z2LW92X2gtUWdsbTduVU9wVzFqZkFoVUhyWnBDdm5qQ0dtckJmaWpVUXE1MFlfVUJGUXZ4SE5xdXdEUlhpbEpxdU4wYzZiVkNmQmJuaXk1RzZJTWlSYVFnblRIOFp3emdGOXpQUVExM1NkRE56UllrRlNYTklfUVNpcnJyWXFMaE91TVBBLTJab3d5UXRLRHg5aWF6czg4ZHlZemVYN2JaaTZMZjBOZTk0?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "bbb2c1d299",
+   "date": "2026-12-19",
+   "title": "India Needs $22.7 Trillion in Climate Investment to Achieve Net Zero by 2070: Report",
+   "summary": "India Needs $22.7 Trillion in Climate Investment to Achieve Net Zero by 2070: Report TheWire.in",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTdGbkVocy1JcGFHeDZnREVmNml5TmlzNmFUdUpSVzBVZTBueDE0RFd3b3Q5Q25MRjFEdEJadmNZNU92N0ZHQ1RQeTFXS05qMDhlMThIZWpTX1lDMDR0SlNsRHNhT1dicWtDeHVHaHJrOXJxbl85TjNpbkVOeXFreDVZVmlHM2kxSXVfdDFLZ0h5eEQ5OGhiZmk4U2hlUDNDd21GbFQtUENvT0FrNzlDRFBPTXNVMXY3NUw4dnYyNnVNSG9fdUHSAcYBQVVfeXFMTXk3Rm5FaHMtSXBhR3g2Z0RFZjZpeU5pczZhVHVKUlcwVWUwbngxNERXd290OUNuTEYxRHRCWnZjWTVPdjdGR0NUUHkxV0tOajA4ZTE4SGVqU19ZQzA0dEpTbERzYU9XYnFrQ3h1R2hyazlycW5fOU4zaW5FTnlxa3g1WVZpRzNpMUl1X3QxS2dIeXhEOThoYmZpOFNoZVAzQ3dtRmxULVBDb09Bazc5Q0RQT01zVTF2NzVMOHZ2MjZ1TUhvX3VB?oc=5",
+   "category": "Environment"
+  },
+  {
+   "id": "eef1466e24",
+   "date": "2026-12-19",
+   "title": "Beyond Carbon Taxes: How Indian Businesses Are Shaping the Country's Path to Net-Zero Emissions",
+   "summary": "Beyond Carbon Taxes: How Indian Businesses Are Shaping the Country's Path to Net-Zero Emissions Devdiscourse",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnRJQWRTMW1VbHFXZVVBV0Y2V1phTUVaZkVvakhneTV3ZU50YTlNZE1zMkVfamFEZzdIcTJVSjdLbUg5RTRtYzktNFdPOFl6S1l6M3pvTG9UODhQc1NWYktCcF9rdTgyUGo5N0tMOVdITHVubmdKMU1CQmJGWHpQNTFxTzJ6Y3c2VkdwUWg1d0VRdHVmRnpGSXFCWFBaMjAxZEhmdHE1Nm13MW05RGlwOWhNXzNTMF9IbnVSb0tDZUtNRm1yclREWlZkTGlMQXBZNUdzMFAtam1wendyQ3Bub251VFBQSjAzbkE0RjM3VdIB9AFBVV95cUxNVmRpLTJMVVFKWDc1cW15VDUzQ1puSXFZUWt2R0VzV1JfWUh5eEVRcTJtcmJ5a3VIb0wwY3JxUld1Yy1GZWM4TUVYcUdsWWRYajdSRkpWMzZLNldhQmpFT2FqeHNHTGJXWWFMRXdQbi12UEhzRFVPREtqZll5R3pMMU9UbVFXRk9idmZfM3ItYjQ5eHhNcmNkVkpUdkUxLVlGMm41N0dGMU9rX0JEUHJDdGxTNkc3WDFhLV9rQ0hRem1CNVIyelN3ck54UkVtRXFLMy1YU2dKZkQydEF4WDVrVnYzTXVjX1ZRRkJpUHNpVHFRRzBx?oc=5",
+   "category": "Environment"
+  },
+  {
+   "id": "14944d1122",
+   "date": "2026-12-19",
+   "title": "Doral Declaration | No consensus",
+   "summary": "The Miami G20 summit’s final document calls for regulatory modernisation and innovation but omits references to climate change and major global conflicts",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece",
+   "category": "International Relations"
+  },
+  {
+   "id": "b6fc2e7dae",
+   "date": "2026-12-19",
+   "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
+   "summary": "Two more flood-related deaths were also reported in the nearby port city of Manta, according to an update from the National Risk Management Secretariat",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "4cf6ad8a97",
+   "date": "2026-12-19",
+   "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+   "summary": "UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
+   "source": "The Hindu · Economy",
+   "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "efbb0bbb21",
+   "date": "2026-12-19",
+   "title": "Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season",
+   "summary": "Influx apparently due to shifts in migration patterns triggered by food shortages and changing wetland conditions in parts of northwestern India following a severe monsoon rainfall deficit, partly attributed to El Niño",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "621f90074c",
+   "date": "2026-12-19",
+   "title": "On human-elephant conflict | Green Humour by Rohan Chakravarty",
+   "summary": "",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/on-human-elephant-conflict-green-humour-by-rohan-chakravarty/article71817578.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "3e36a351ce",
+   "date": "2026-12-19",
+   "title": "Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To...",
+   "summary": "Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To... Live Law",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTjhBSU1paXdNTk94TlZ5QVBSSHRpY1lIRzYtRUtUWWZENndqdkhQb0htcXVWLVZWVGJrTU1tWDRlV0s1RjNLaG8wY1k4cXYybnoybXoyYXZJRVRqcVZ3V2NXM2xvdExPVnNURWlwVEpyQjhtVjJlTGtlWWpBdWRpMUNsRDlrSFl5ckp3cjhOT1BjT2c5VXdFUG54NlptcjJtRGhOb094MWpQeWhvaWpRUXYycWpLaEJ1azRaMjI1UFFwanR4M1NxVUp1a1VxRGU2MmJJazBDY2tIUkpVMERVY0lGendmbV9PekM1eGFHZ2lkNWR6blJNTXp2bmE0R2tPM2czaXlYYzVCWlFIQ0xnQ3gzODfSAZQCQVVfeXFMUE44QUlNaWl3TU5PeE5WeUFQUkh0aWNZSEc2LUVLVFlmRDZ3anZIUG9IbXF1Vi1WVlRia01NbVg0ZVdLNUYzS2hvMGNZOHF2Mm56Mm16MmF2SUVUanFWd1djVzNsb3RMT1ZzVEVpcFRKckI4bVYyZUxrZVlqQXVkaTFDbEQ5a0hZeXJKd3I4Tk9QY09nOVV3RVBueDZabXIybURoTm9PeDFqUHlob2lqUVF2MnFqS2hCdWs0WjIyNVBRcGp0eDNTcVVKdWtVcURlNjJiSWswQ2NrSFJKVTBEVWNJRnp3Zm1fT3pDNXhhR2dpZDVkem5STU16dm5hNEdrTzNnM2l5WGM1QlpRSENMZ0N4Mzg3?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "b445e8668d",
+   "date": "2026-12-19",
+   "title": "RBI governor asks banks to strengthen cybersecurity, ensure time-bound resolution of fraud complaints",
+   "summary": "RBI governor asks banks to strengthen cybersecurity, ensure time-bound resolution of fraud complaints TradingView",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3p2OWEzTE1CQXV6Zk1tdjYyUEg1SDdIQ0t0VTJLVjBFeGwxZWJDUXBIYmFrNDhhZnJxS2xTb2VETFVxa0NNZ3Zha1pmb1ZvY2Q2cDIzNkMzY2xXaGx2bE1CQkRIbTIxZ2xNZTZwaHVTLW5MT2psa0VNaDlTbUFrMGJfQVdKRGJ4cE1vTE1adkthQjRScXFNRzZNazF0ODFzbF9MTFZsMXJuYjNjcUxrSDJ0bkRkRTliT2gzeVpqTkZyd1ZEVWMyWndEaVdkTGkxV3dhOGJaQkFZV1lBVEZEdDNZbnJieHR2T2ZrakJOc3oxdWdSdGc?oc=5",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "88d3caa370",
+   "date": "2026-12-19",
+   "title": "RBI repo rate may peak below 6.5% if energy prices fall, says ICICI Bank",
+   "summary": "RBI repo rate may peak below 6.5% if energy prices fall, says ICICI Bank BusinessLine",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMFo5aUNzeWlHcDA4MHFKMi0zbVdldDliTlVzblB2UUIzMllURXluZHZqWGhNMWMxWS1zMkd4eGw0MzYwTW53bXJjem1KQ0pGYy05SjBuTXF5M25fMjJXSTRNZkRJaC0xZDJwejNaOHN2TFcwbDgwaEFZZnRIYjhSVEZHdnBTY3JDVmtESDB1amhrclQ1VzVMYlBEZ1Q4UTVmaEYxd244U2JJT3JNcGtmX1U5RUlvSUVqQTJVSXpiZVFfb0lQNGZmVFQzV3djSS00Tnc?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "21f99eb2b3",
+   "date": "2026-12-19",
+   "title": "Rural employment scheme provided only 25 days of work against 125-day guarantee: Report",
+   "summary": "Rural employment scheme provided only 25 days of work against 125-day guarantee: Report The Hindu",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU3V0MU1ZR2swal96d1hCNVJjODZrREdueXF6Tk1UWUoxZUdwRnpxZENqblp0bFdkNlY3ekY0cnJEVDI0SG9jM1o3aWRxU0NTTkI3OGF3STRhdnVCRjc0dnBMYmNXNVBhNENYOUpGYktSVmVya05lT1lEcy1TeExadENsbHg0aWNIdDFWSXJDYkpEZ0stR3pQWkc2UHpTUmJFc2oxNlQ0R0JaT180Q25Ra3M3VE5BQVJQMlJOcjFZckxqRFVaZk1NdEdpanFaaVpzNS1HRWxJLUVTUlBDMXfSAeQBQVVfeXFMTkc3RDhPUlV0WlUySkZJWUFDX0tTWjZIU2dPQnA3bGRJSWw1VWhJSzVQcnBwRkJsMUhtSkVPb0x2eUVGQ1FrY0Z1eEpHT2JZSXZXM2JmODF3ZC1RakhoOEhsdXE4d3NXTmRnVjMzWEVFMTNUbFM5MVphNUlXMG9mYTFmbHhqcTRUU1hxX3FLYnRsanZqNU0zSnkxbDQ2ZWJwcjFqR0hmc2V5WU8xZk9JTW9SbjBMbGc4X0wwWUFlUU44NGw4WUdIUDhwQkRXX2ZjNXRuZFZBcjctRi00SkJ2dmVhV0Qy?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "365bdbe14c",
+   "date": "2026-12-19",
+   "title": "'Army officer needs peaceful home life while guarding borders:' Supreme Court dissolves marriage due to irreparable discord & bitterness",
+   "summary": "'Army officer needs peaceful home life while guarding borders:' Supreme Court dissolves marriage due to irreparable discord & bitterness Deccan Herald",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWlhLN091eTR4WERtbWh0ZWhrUW9keHpLT2tBbVBFSEQ4TGxpcHlxVFVBUzlqRmNOVDN2bFhBck03QjBCVzdvaXBsdXo3TGl5ejJZQ3l0MWV0UzNla2NvcGZENmVSODRwa3J1eHQ2MURhMUFlRDdxQXI1dklNN2hkWmZrTVJ1Yk8wVkNMWG5wTWJ1V0J6elpGUWlLR1NzS3o3Mk03YmNNVC02ZVpyTW5Qd1d3R1ZlTjBES0Ixa1VybVU5RWhYS1FfQkR2YWRwT2NkcXYxZm9Qdk9tYi1NRENBVzQ5X2FvSGtqcVhVYl9vY1dZWk9TV0l5Tnd1M1lGRnhhZjU1YQ?oc=5",
+   "category": "Defence & Security"
+  },
+  {
+   "id": "0fc296cf20",
+   "date": "2026-12-19",
+   "title": "Delhi Cabinet approves 123-officer GST cadre to curb tax evasion",
+   "summary": "Delhi Cabinet approves 123-officer GST cadre to curb tax evasion ANI News",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXNtbXBiV2s2UHkwazJnRGlrNURMUzFCZUVPTGExcldibGFOdklmREZkMVB0b1A3aXM0MWJQZGpzVENzX29laWExb3RuVmNnQjNzZXFoaFNEMV90TGpJYXo0SUVSbVFuV0s4WHAxTDgtWTVpaFMxQ3NOQXRKU3NCSzlSQkhHNk9VbWo0U2VJNm9XR0dyRTkzX2UzMVNhU1hYVXEydjZ5X1dXb19NVFplc3lQZnVLeEE?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "9da782ca92",
+   "date": "2026-12-19",
+   "title": "India’s young adults are anxious about climate change. Who is listening?",
+   "summary": "India’s young adults are anxious about climate change. Who is listening? India Water Portal",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVcyLVhvbURwTTlpRlI1b1ZDWC1Kd0lwNVM5NE14QTczV18zUllFSWNPMEdSQlZYc0QwZnNDOVlVa0ZDalZiWHlvdkxhOGRLTEdRU2hUWHFnSG5tZXMtamxUb0VMazlTX0prdVdEeVctMk1mLWpoMERoZm10VXVsTWZfcG5PTVB3clhZWG1QWmM4Rk56Q1hpYXg1MC1SbzROQXRhTVhzZFZVRmwtNmpVYzZabmNhdjMy0gHGAUFVX3lxTE1rYVgtWnpjajZXVGc1MzhTZmt5X2JMUXVRa3NMQWlpaXZaQkhCUEo0V0Y4WGt1eDFwVTJKMm5JZklGLU5OZ254MEtBOUljc2IxSkRlSTJJMEZENGJLajJZcWdxMTBMeHd3ZTdNRFZpRjhOM0tkdHlyeF9IRGh1aGVGRUJRM3RfN1VHX2tUb2tyeDA4TURKd3lZbzJrTFdRZF9WakdGcmJsZEdXV3RsWEYtTnJDcjdiYXZhamxIRHhsczV5N3dFUQ?oc=5",
+   "category": "Environment"
   },
   {
    "id": "0ee39b07dd",
@@ -441,6 +702,15 @@
    "source": "Google News · Environment",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTFMtSnlvZk5EUmRGNjdBSVZYcDVoM2hWYzFQancwQkZJSHY5eVVFekZRZkJHX3oxZ2pGdkhaZklhNUJ5a3B6UkJBcXRrSHU1ZFBPVzJhR2JpSDA4dXNGd3M4RTk1UnQ1ZFk5VWw0ckMtbmlwc2Y0ZTUxQkIxMlljeU8xV0Jqakt2WGZualZaOTIyT0dHVU1QeTJzalc2MnVlek50ejZzeHJiZEdWckdZWnEwdGtHaXNBN1RXbTVGTHQ0R3U0VzZESnB1Nm5RbzhzQmE3U2YzZWdHWnctUkJodDdqZmpxa3lQaE1kNEEwUlhDbkFRYlNIMTFadHFxVXFpVURtWHk0U3JxUQ?oc=5",
    "category": "Environment"
+  },
+  {
+   "id": "d75efe3f81",
+   "date": "2026-12-18",
+   "title": "India unveils climate finance taxonomy framework: What it means for green investments and MSMEs",
+   "summary": "India unveils climate finance taxonomy framework: What it means for green investments and MSMEs SME Futures",
+   "source": "Google News · Environment",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUl6aThvaGRUSlliMVI2UURoMnZlVnRhZm4wM09mYkFnSG10cDZNRWQ2RkZRVGdyQ3NtZ1ZtQ003cUJfRTQ2RlExeFNjNXh3UDd1TFRsbXUzNTh3c2ZPT3hLYWZzdFF0Mkw1dnVYYnJtQUhYR2VRZWRieG1YTnZhcEQxdDBGRkJ5LXdR?oc=5",
+   "category": "Economy"
   },
   {
    "id": "e6ed34a72f",
