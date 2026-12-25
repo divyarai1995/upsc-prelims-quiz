@@ -2,6 +2,159 @@
  "month": "2026-12",
  "briefs": [
   {
+   "id": "1a9d14bc23",
+   "date": "2026-12-25",
+   "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+   "summary": "BoI has temporarily suspended fund transfers and beneficiary addition facilities across its retail and corporate internet banking platforms. A detailed assessment is under way",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "9ebed25ed7",
+   "date": "2026-12-25",
+   "title": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+   "summary": "The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "250ce281d8",
+   "date": "2026-12-25",
+   "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+   "summary": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/haryana/haryana-congress-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71853507.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "6e96f45ad4",
+   "date": "2026-12-25",
+   "title": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+   "summary": "While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "cb2cab4fc9",
+   "date": "2026-12-25",
+   "title": "Death of Hyderabad-returned teenager sparks fears of Nipah transmission in A.P.",
+   "summary": "Department of Health, Medical and Family Welfare, however, issue a statement that Nipah had not been confirmed in any of the tests conducted so far in connection with the case; urge the public not to believe unverified news or rumours and to rely only on of…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/death-of-hyderabad-returned-teenager-sparks-fears-of-nipah-transmission-in-ap/article71853205.ece",
+   "category": "Health"
+  },
+  {
+   "id": "9a78769cd6",
+   "date": "2026-12-25",
+   "title": "Three dead as Syria security source reports Damascus car bomb",
+   "summary": "State television reported \"an explosion in a taxi... in the Mazzeh district of Damascus\", an area home to international embassies and United Nations offices, adding that it took place near a security checkpoint",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "7acd5625ae",
+   "date": "2026-12-25",
+   "title": "RBI intensifies cyber vulnerability tracking, IBA plans frequent meetings with bank CISOs",
+   "summary": "RBI intensifies cyber vulnerability tracking, IBA plans frequent meetings with bank CISOs bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaHNwYktrcEdUNHBVMlNZZXJqQk1GeUxDM1FBeGMwOGZjQzY5SDJKdlltaFUtZVVCcE9nVWxFZ24tcnBzOXpzZEpYYlE3YndxaERhck1hcnBpM0hQZWdfX1drRUt2UGN1aXJtai1uVEdtbVo5ZXFiZm5rUUFtR1ZMNUU4M1BGWlFuamJ5LTdNUWFIYlU1Y3pzdVhzeHd1dm9aT3dhWEVZaTdIN08tcXI1dE5nOGI3Y19yQ1UwbEo4SlE0bkdXTUZQZ3hFR2FjektGV0JsQTd2cHVtUlpsRHVGaVIzVdIB6AFBVV95cUxOR2VlZU9STkRYSjJMU1RlbHpya2F1TEQtVXRFWndUbms1ZU1vQVBVajBNNkNRN2FvZThSdDQ1X0pIbFFaeWRDTHFRNXhXNUttMUtKSG5XTzBkY1BMQVROQTdnZnRVVHBiTE1CakZLWjlEVk9WZ2dFQ2JGTjFHd25QTzdDQmVjMC1hLTFfZFhydHl5WGlubXZHbnp2M0xzbjF2d3VtZFBIbF9TZFRqNXBvQ0RVWmoyX1J0QUVXcW9rQjNBWUVFRXRIejNXWnpRUGV3ZHZxVmtSbzVobm12Uks1WjlOUEY0RWZC?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "13f7fe88c0",
+   "date": "2026-12-25",
+   "title": "RBI report: Inflation proving tough to control",
+   "summary": "RBI report: Inflation proving tough to control The Times of India",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVQ0MXdGRjl6MU45VmV2MncydXFnYXprZVpTWEdULWF5cjBCZl9ZNkN2OElnRGJRR1FMMl9Oc3Y3US1IdzV3Qjk0U1FnbFJTRHloNGZsdWt4bHZ4NkNlYmlwTXV1ZUxGSUZZcFRzdlJlNjlXU3dxU3NBMm9hcnBFRHo1YTNRTUZIamsxOThLcHluZ1h3ZnBBMnFBMk9qX0xVOENNUmlTSWYwT3RaNmtpSGFWblNCMkNPM05sbER6RUJ2S1VmWkdwRGlhZ9IB0AFBVV95cUxOMmFjOGpGZXRfQjZ0SW5qSWY5S3VEVGRNLWJVSmdYLV81NGZxQm9RMTE4VnVJQlNkMGhwWDhxQTd1bHpOZGRiTzh2cy1Wc243Rl9zN09haURjNlNmS2laWWplM0ZOQmlJa1lvYWw0SXlRZnI4aTE2YnFoZ0R5NS0tVWlLazRaazZrZ1lFWG9XbVowcTJYdEQ1RjRTNTJ3MDZPdllRNjJyblBrdTlNSDc0X2E1TkM4NVJwam5Cd0QzY1BzUFF5cWwwM29NckVsS3d4?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "30dfc0ed48",
+   "date": "2026-12-25",
+   "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+   "summary": "Floods kill 115 in Congo's capital this week, health ministry report shows Reuters",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "155c946967",
+   "date": "2026-12-25",
+   "title": "MGNREGA left in disarray in Uttar Pradesh, CM must answer: Congress",
+   "summary": "Poor labourers do not need empty propaganda but require the right to work, and demanded that Chief Minister Yogi Adityanath answer these questions raised in the CAG report, says Congress",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "8609e70912",
+   "date": "2026-12-25",
+   "title": "Between temple bells and election drums",
+   "summary": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. But beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and liv…",
+   "source": "The Hindu · National",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "9c60a9c150",
+   "date": "2026-12-25",
+   "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+   "summary": "The WHO said it had convened its ‌Technical Advisory ​Group on Virus Evolution (TAG-VE) to review ⁠the latest scientific evidence following ‌the detection of the cases",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/sci-tech/health/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-cases/article71855696.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "fc6e6ec313",
+   "date": "2026-12-25",
+   "title": "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty",
+   "summary": "",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-species-discovered-in-india-in-2026-green-humour-by-rohan-chakravarty/article71844323.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "4ecf16d750",
+   "date": "2026-12-25",
+   "title": "A tiger’s escape offers lessons in preparedness",
+   "summary": "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats",
+   "source": "The Hindu · Environment",
+   "url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
+   "category": "Environment"
+  },
+  {
+   "id": "94c8734b84",
+   "date": "2026-12-25",
+   "title": "Supreme Court Dismisses SLP Against Kerala HC GST Investigation Ruling",
+   "summary": "Supreme Court Dismisses SLP Against Kerala HC GST Investigation Ruling TaxGuru",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUEZfdlowMFhMT29OMEtiMzdFUTBPbnE2bjc4MlJXejFhY2p1b2pUcHlxeG9mbDVtY3ZPanhXWTlGM1FCMjlLVWpBbHdLSmxlUzJ2XzRhLTJYZGFiazJPcVpfR1JRNnVIcnl1MWpEaVpqNEdQRjdFWEJGM1FRTm05aFpaY0Roa1NmMGN6ZmZvRGN5Y3pEdzVHZW5KVDA0NHRuaFhXenZ2TC0zMFpsa3lPcEI0S1NwUFE?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "914cf5e187",
+   "date": "2026-12-25",
+   "title": "Mawan Dhiyan scheme will not be discontinued: AAP",
+   "summary": "Mawan Dhiyan scheme will not be discontinued: AAP www.thereportingtimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmJydkY3VUx1N1plTnZScTdkeTRBMnhjMS13N3UzajlySFZFWkF1RUJicTUyS1JjMzNGNmFMRnlNQzhrZEFYVVJBbEQ3Y2VuaUlrWTNDZE9FTmE1b0pMV1dQTEFfUTNjUmloVDliRWcyMUEwRlBTb25GV0FrdjBpd08tWlM5T25NcEpN?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "f235fb2596",
+   "date": "2026-12-25",
+   "title": "RBI makes fine compulsory over failed UPI transactions, delay in reversing failed digital payments to be",
+   "summary": "RBI makes fine compulsory over failed UPI transactions, delay in reversing failed digital payments to be The Times of India",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPeGhRdjYyejRnNXdQd18yX3hYMjJXcWNYSTRqQjZzWEFtUG9MZV8zdzJSSy1EQnl6YlBnaHI4LV84TlZlSFdhSzZkamNvSnpUZzJhelQyX2JvVEVoSEQ4UnFKRlk3bTRfLWhwU21QM243eVlJZ2J0eVVxaEo4OThQRlRJS1ZteHFtbWJodkt2YkVsY0FDTmV5ZVdtVC1aVWtYZzdQWTczRlY2MnE1NmtwTEwzZEVHbTZFMDdvWWJMQlpCdEJwdFdkQmx5bkJTUXpuZnBmZkFEb3J0Ukp1WVF1YmJDUHdOc21jamp4Y04za2x1WEtTb0JtMDB3WEZGc2hzdE5KeUNZTGdYc0pCSGhGTm0wRE5nTEVqNG1aMEs2ZmYzLTJZangyOGhnTTgtZFhOYmFVdk5R0gG7AkFVX3lxTE4tX3VMbGZHN2hvS2NXeGFiZzluQXM3VFk4cW85X1dibHAwZ1MyamE1MzFkZ2VGSVU5b09ZOU5TblI0V1VkMERIcXdjZUVZTUI5alF3YVotdGlkOVR6cHlGSTJLeWFBcmh1eWJQSmVVZERJc1k1V0pWZmZSV2c4MEtTZktRNTEyZ3FVdEJDbzI1cDlVSldxSUlFcE9KV3o3bUZnSGZSU0JFLTQ5SDV1TFcwbHJPTS1qNlltdl9HZHlzWjNZT1Ffd0NiY3dNMVBEUXBmZG10UXJCYXNNOXRoeEkyMDh5Mk16RXpaNWpTMnV2S3VhbS1OWHdYV1Y4WGtjbFFLdGEwallLU3hxem5SMmV6QUVoYWpudWVHVlU2ZTEyMVhpLURiamcyeW82SGN1VkpLdE5udnlnY3lrbw?oc=5",
+   "category": "Economy"
+  },
+  {
    "id": "3f8a0c1ccc",
    "date": "2026-12-24",
    "title": "Winter Session of Parliament Day 4 LIVE updates: Opposition protests in Lok Sabha over Rahul Gandhi being stopped in Bengal",
@@ -143,6 +296,123 @@
    "summary": "Report on NIMHANS international conference highlights implementation gaps, lived experience and shared responsibility across institutions",
    "source": "The Hindu · National",
    "url": "https://www.thehindu.com/news/national/karnataka/the-lancet-report-calls-for-life-course-multisectoral-approach-to-suicide-prevention/article71835301.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "dbf87a2ecd",
+   "date": "2026-12-24",
+   "title": "Sri Lanka says no talks with India on proposed land bridge since 2024",
+   "summary": "Sri Lankan Health Minister’s remarks came amid renewed attention to the proposed 30-km land corridor after an Indian parliamentary committee on external affairs examined the project in its report on India-Sri Lanka relations.",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/sri-lanka-says-no-talks-with-india-on-proposed-land-bridge-since-2024/article71854189.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "1595c59c28",
+   "date": "2026-12-24",
+   "title": "RBI bars exclusivity in cross border remittances, mandates seven-day fraud reporting",
+   "summary": "RBI bars exclusivity in cross border remittances, mandates seven-day fraud reporting bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDR5Vkx0ZmVmSlFaQWkxdVQ5QmRWWlpPVXA4dEg1NFcwSjc4UzBONnNEZlZ3SU44QWVWNVJLOUs4QXlVX2xMV2x5TUYtbWY1ckRUamN5bGhGMjVmcWhJN2xNMFNhWXYzNm9tZmxmb0p6eU1acGI0T1FEdkZvQ0NXcHVnQjVwRFVNdHc5Vi1NWGVZemxGQUp5TlFsczBiQ3hpNDFXVnNtd2ZqTEhMbk1rTWJxSlVnRnU2MG13N2JfUnZwQURaUHI4RnpmRlBrVUpsOWM0cVhwcWFLMkZa0gHiAUFVX3lxTE0yYXdSbkUwdUJ3WlhpSTc3bTJSZnl1MmVPdGtpSmJrSEl0RG5Vc1BERW5oamNGWG9kb3luYlVhYzlmc0VtNV9qSU9qemVYSVIwWEQ3bVVEXy1QWDl5T1pFMmJZVnU0V25vUnhzbE8zdkpNZzkxM1VZNUpZdElhWHlXbHBvLW4ydkxlZDFCN2s4N2dxQlIxWWVqa0J3NDN3RnNEV2ZlMGF6a1FzXzZRSFlObWNkeXJzNWZQbkM3RmU2UjNSV3hsU3hCck5JX0twNG9IZmpaTnJHY2xPcXVWaUg5Z3c?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "8f479c46e5",
+   "date": "2026-12-24",
+   "title": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
+   "summary": "The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
+   "source": "The Hindu · Economy",
+   "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+   "category": "Polity & Governance"
+  },
+  {
+   "id": "08359443ca",
+   "date": "2026-12-24",
+   "title": "RBI sells net USD 23.8 billion in October as rupee faces pressure",
+   "summary": "RBI sells net USD 23.8 billion in October as rupee faces pressure bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUREMXRZdjczYTlIVFJUVVhMUXpMSnVKN1d2R0lOeUx0YXdGdDlCTG1zeFRrWUtWTEw1aC15Q3dlRUZmbjltZXlBRzB2NUR2QWw2cno5Yzc3Tmpxc1RycGhjaktjZ3Q3YXhMekxLa2FCaC1uUDdKS2djengtWlBoVE1uQXVyMkdkUi1SUW15MEl3ZlhWMUNDM18yeEhBUkV2UTdPdzRtRVdwZlVUQWRoY0pGN3lsSE0zcF82OUxobXVid2lx0gHKAUFVX3lxTFBWMU9LcTlCVVp5bUtVUTFHRU9UTWN0R3hrMG9OZzlIV3haQlptZFMxV0l2ZFZQVHVjQ08tM05kV05wNzNXSk5xWEd3Y1pnX3M5ZXh3dTM4TGo1S3lzY3NMZkJ3dEQzdWtlZTduUkpqdHhZRXhpSkttTVZ4ckpxRUJMdUNBSXBXZHg4Vjc4dnBKaThZNVFMSmFadUgwb1N5eHVUamFEVlpWaTQwMXJjTWVsMlVtUkZlYWw1UHpEUmp0SjBaUEpsWnQyaXc?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "7cc5fef2b1",
+   "date": "2026-12-24",
+   "title": "Cambridge University chiefs face calls to resign over 'inappropriate behaviour’ accusation",
+   "summary": "A report into the allegations commissioned by the university has not been officially released but has been leaked to newspapers",
+   "source": "The Hindu · International",
+   "url": "https://www.thehindu.com/news/international/cambridge-university-chiefs-face-calls-to-resign-over-inappropriate-behaviour-accusation/article71853062.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "d43a0616d9",
+   "date": "2026-12-24",
+   "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+   "summary": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+   "source": "The Hindu · Economy",
+   "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+   "category": "Economy"
+  },
+  {
+   "id": "81098da630",
+   "date": "2026-12-24",
+   "title": "The sign language, heard at last in India",
+   "summary": "Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs",
+   "source": "The Hindu · Science",
+   "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+   "category": "Health"
+  },
+  {
+   "id": "9114c09b21",
+   "date": "2026-12-24",
+   "title": "Money supply inflation link weakens sharply after FIT framework: RBI",
+   "summary": "Money supply inflation link weakens sharply after FIT framework: RBI bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORXBuS29zMFhxSFFuSWxaNWNCLUtvSm5xZjBndWxQMHE3U01zZ0tubmQ0Z0pBSHFJQ2lmVm5ZT3doTWR1Qk1YLVZuNF8tRFNXTmVReHRJNHNnQkxjZ3VHcmRscnZNUENSTnBKaktJczltUmVUWUpJVVktN2VIR1gxZzZTQW5sWGNFbXM2YXZ6MkEzeEkwOWFHNndGcHhXeHc0cnI4SEhGU1p6VU5QVHZ5a0J2SG92WFptMHdGYUxlVkVzTzFKNTZz0gHMAUFVX3lxTFBzNXNlNFFwY1pTZWdUcWhiOVBYVHc3cjJqV1hnMWtpVW9NMFVsVm5XcW1iRTdIT2hXakl2VS1NTHdZZnJObXBjUXVkQWJ6RkJOdy1EWHQ0STF2RFpsTWE5SFdsdFRjY3BMTnRORzQ2ZTRWT0M0OEI5ZENIUEdNQTVNX01WcktUdy1hTlFhUzMxRkdtaGNNTjBZajVraVRNRzM4b1hyZXJOWmxKZ0JBSS1IeF9uT1pJZEtfOTBBeXNnYW1ZVFUxMXppVzIyRQ?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "41a061363c",
+   "date": "2026-12-24",
+   "title": "RBI sells $23.8 billion net in spot forex market in October after four months of dollar purchases",
+   "summary": "RBI sells $23.8 billion net in spot forex market in October after four months of dollar purchases BusinessLine",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjNtaUJFdkpnWkQ2R2FKUFp1Y2xSaW1maFhZeG9pQWNOVnJoYml5QzJRb0ZYYm1NRlVjV3FGVGZaRzk0My1lRjdEa1hNT1ozYWQ5T3lxZVJKRnBya21zR2dFT3BUV1oyVGVrdFdMeWFReG5rakxBYmxFVWlNMFBqVXBPeG9HNFVLTzRsakVHUS0ya0xwUmZxS0NjNjBPT3o5TF8yNklwN2xwTUNuYkMwVjVkMnRTbVV1eDVrRFVFOTVxdFRqQVJZ0gHOAUFVX3lxTE4tNExXbDRnaUtfMTF0ZjR1dUhHeTZ0VVlaenRsb2l0UnRTYzAxeFloR0M4dGNXY0FVU2VMU1JHdUJRdXNhUk1YRXhUNTkwcF9uTExFa0dWcHZ5UzFZM3FjWnA2dkJ6WGpkd2k3OE5iTnhZdDk0anZRQllGV0R5UWRkOE5JaXQzTzhycGk3VnJNZVM2TzVkdmNBMjlpaS1kWHpYak1tbFVnS1NXekFXWC0zNlZoTlVpa1l2QWNGMExzeS1oOW5LaUxjN3FZSEN3?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "93aea1920b",
+   "date": "2026-12-24",
+   "title": "RBI Turns Net Dollar Seller In October, Offloads $23.84 Billion In Spot Forex Market",
+   "summary": "RBI Turns Net Dollar Seller In October, Offloads $23.84 Billion In Spot Forex Market NDTV Profit",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2E2Yk9hbDZuaTlrNTEtRzVzOHhRcFZRWHFQQ0NyRVZ0MWE0c1FSeEFHdXpwRmw3YUVlU296UWdySkZqbXBKUm5HMmE4RFFkZE5zRUgzWjIzYUtjYzhNN2ZhbUFsMGszWUp6X0tKZ1lZMW9sRkVra25rTktrcXliNVVNb3MxS3NNd0VwQkJPeVMwakk3RF91cUNmNi1VZEp6dUZfSElFVkY2aWZTT3UyZXd6MnF3ZGdwWUhkNXVwTm44UlZSMUHSAc4BQVVfeXFMTmk4bnlTcWtSanJWN3Fnb25WNmhaR0JmUU5oR1NraDBLUUFiS0pQdEphdVFoQXFweVhkaXVER1RxNC1pSnQzNUVXdGl3TklmSHY1V0pVWHg4T2h2b0tZUWFKaldFdkZ6UkVPbnkwd2tYN2Q5Nk5YY195UTJPVjd0Q2R2M1FMdGc1Y1VZVVlkazFQQkFza3FOS3JjLWFISlROZGgzOHQ2dmRfT3Y5MXo2ckJxSE1PTC1oN29rNkJTbFZYVEF1Vk4yS3FvaXBYQ2c?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "59f5419f2c",
+   "date": "2026-12-24",
+   "title": "High Court Halts Bhagwant Mann Government's Flagship Cash Scheme For Women Ahead Of Punjab Polls",
+   "summary": "High Court Halts Bhagwant Mann Government's Flagship Cash Scheme For Women Ahead Of Punjab Polls NDTV",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTGlhX21DWkRuQWdKUk9aTnBfV1oteGR6ckl0VElGemRwYnNmUnA4WC1iWEtDc19xY2ZTYnA3ZHkyTGcxcUEyWVdsamZUSVJ1Qllqd0dGQ01wRDdSUFhPYk5YeE01RkU4VlFIVERiUE5tU2dvTmFLeWJNdDNuT0ppVVFCeTNJd3lRVDc1aG5yd0Y5b1hhR2tYUkw3bVJYQzEzUlhUcGJQYWFhR2xlYzdrZjZvNktPc2tsNnlpdm93VEZuX2dCZjNsOEdwbUpwYVl1bG53MzdVLS01eTDSAeMBQVVfeXFMTnNrRmpxZThpbWJnZS1GMkl4ektrcXhTS1M5QUprU25EYVo3eXpJRWdkdkItRV85Yy1pZTZ0SVN5QzNxRHBsNFBKV29POFpLZjdDRm1vTWlJN21nTDdkZGcxcDdrTlp3NWZwYXdQOFlaSWUtUlpDZTE0RmJPZ3pmb2V2VDNxXzZBMDBBSHV1TW5FWWdMRFlab2FCd0F2VGphNmg1VTBRb1l4a1FxWERkblk2clZ2N0NYRDdaa3AyWWg0Z1BmaVdTbzhfQ2hSUTFObkpNa3kyLUNDZ01uVVFSWW1fWTQ?oc=5",
+   "category": "Schemes & Initiatives"
+  },
+  {
+   "id": "778a4db591",
+   "date": "2026-12-24",
+   "title": "RBI consolidates digital payment protection norms; mandates automatic compensation for delays in reversing f..",
+   "summary": "RBI consolidates digital payment protection norms; mandates automatic compensation for delays in reversing f.. bfsi.economictimes.indiatimes.com",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSXFKSlJYTm5hanpuQkNwdmNuWWpBN1RNY3daTG5pd0wwUXdSMjhHbmpXWFV1VWZfckFGdllLcG9uczQwOFlzVkpoZUEzTFVpR3plSXI4UUFhZnlqR21GWmh5SkdvbmFiUUpzT3B1NHgtcVM1djJ0ZXVqb1FEaS16Zl9JTTZjTFdMbWdLNHFLcFJMS3JhdXJ6Z1FyT016QkF0SVNVN0txbGlQdzhacFVLMmZBQzFwbTBWT194V0NwT3FwTXJlSHNIM1JiT0pUdEprOGVqQkFvTlB6V0JFVldZUC1IRXd0d2FtX0k0VnV5Nzdhd0thaGw1cHprdVB2WTZvTDFuQTZlbFAzZUZhMWNlSVpFaDDSAZoCQVVfeXFMUGZ4NVhVTjhyQUw0eWc4U0ZpUFN0VTAxWGVBdHM5aDJDMHYyMUhBVjE2eWZYa29KUVF6UGtRakR1WHBCTjdDOTdjN2syYWltbVNtckxMWDJmWWxOWmY4NE8tLVFpLVhDOG5vUlZVNHUybU9pUV9qZzJLMUhkbHpaazduUFItWmFEdGplMG9PazA2dUhkeDRoeS1CRG8xVzViakRtanVSV0RsWEFsNy1GQ0xBQVhjcE9YS3JRWlUxRVpRclJyX0RjTjJmYTF4N0ZqcUtQY3NaYjJUeEJRQ0xzSklYTDNTNmdwVnNtNlEwS2Z3RjhoRUtrU09acGFFbGZXSmtlVlg1WGF4TU83dllKcVBRN1FjLVFidjBn?oc=5",
+   "category": "Economy"
+  },
+  {
+   "id": "a9f91cc1f0",
+   "date": "2026-12-24",
+   "title": "Climate-related risks add to fiscal pressures: RBI paper",
+   "summary": "Climate-related risks add to fiscal pressures: RBI paper The Financial Express",
+   "source": "Google News · Policy",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVHJMbHAwZ1E4LVJJZnk3NllPTi1kT2ZVbzFxNGJfZEtUbzlqM2dMaHEtQlZpWUxPUGlvM0JFMjNWRW1vSjBOTmVaWEc5QTVXaFdKUlFDci1rZ0pJSlN3TDZRZlp3cTBwVG9Mei03NXZCaUcyQmo1VlA5QVdFVnR0bDNIaXo5akM5d0VWMVdranRiZzExR1I3ZXZaYzdHcjEzVVRyMGp3S2wzUERtTVlzSEV30gG4AUFVX3lxTE50SElwNE1WM3o0N0tsWHNLSW1yYmRUQmZUTFNPcUZic2RYTFplMkpUMGJFaGptXzJic0V3WG15WkZ6TkhXRnVlM290b1c4V3B2OXZfOHowWTZ2d3Z1VkRuU3pIVU1LSmZ4am5YMm9aaE9oWjBrUVpGN3FwZUlWaWRESEdTQk1yZndCZ3N0anZDVUowczdLakdOejZ5eFlSM2pIMGh6OGI0ZWs0aFZfcnJhM21OZE5iamY?oc=5",
    "category": "Economy"
   },
   {
